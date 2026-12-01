@@ -7995,5 +7995,293 @@ W-8BEN 篇讲的是**股息预扣**：住中国炒美股，股息默认被预扣
     tags: ['bank account bonus', 'checking account', 'direct deposit', 'Wells Fargo', 'Bank of America', 'Chase', 'Citi', 'SoFi', 'US banks'],
   },
 
+  {
+    slug: 'unclaimed-money-self-check',
+    title: {
+      en: 'Unclaimed Money Self-Check for Chinese Americans: The 20-Minute Official Guide',
+      zh: '在美华人如何查自己有没有"无人认领的钱"：20 分钟官方自查指南',
+    },
+    excerpt: {
+      en: 'About one in seven Americans has unclaimed property, and states hold roughly $70 billion in total. This guide covers the 20-minute official self-check in three steps: search several states at once on MissingMoney.com, then re-check each state official site — New York and Texas are not in MissingMoney.com, so search them directly. State-held money has no deadline; an unclaimed IRS refund expires after three years. Also inside: a three-state official-portal table, four federal sources, name-spelling variations for Chinese readers, and three scam red lines.',
+      zh: '约七分之一的美国人有无人认领的财产，各州共代管约 700 亿美元。本文讲清 20 分钟官方自查三步：MissingMoney.com 一次查多州，再去每个州官网逐个复核——纽约州和德州不在 MissingMoney.com 内，必须直接查州官网。州里的钱没有截止日，IRS 未领退税 3 年过期作废；另有三州入口对照表、联邦四处查询点、华人姓名拼写变体与三条防骗红线。',
+    },
+    content: {
+      en: `### The short version
+
+1. **This money probably exists.** The National Association of Unclaimed Property Administrators (NAUPA) estimates that about one in seven Americans has unclaimed property. States are holding roughly $70 billion in total, and returned $4.49 billion in fiscal year 2024 alone.
+2. **Checking takes about 20 minutes and is completely free.** Search MissingMoney.com for several states at once, then check each state's own official site — New York and Texas are not in MissingMoney.com, so search them directly.
+3. **State-held money has no deadline; federal money does.** States hold your property indefinitely. But an unclaimed IRS tax refund expires after three years — after that it belongs to the U.S. Treasury.
+
+### 1. How money gets "lost": the state holds it, it isn't gone
+
+Unclaimed property isn't lost — it's money that couldn't reach you, so it was handed to the state to hold. Common cases: a bank account that sat untouched for years; a paycheck or refund check mailed to an old address and never cashed; a rental deposit or utility deposit never returned after a move; insurance refunds, stock dividends, or escrow balances.
+
+State laws generally require holders to turn over assets after a period of inactivity (about three years for most property types; one year for payroll checks). The state is only a custodian — ownership stays with you, and you or your heirs can claim it at any time, with no deadline in most states.
+
+NAUPA estimates one in seven Americans has unclaimed property. States hold about $70 billion in total and returned $4.49 billion in fiscal year 2024. Immigrants are especially likely to be affected: every move, bank change, or address change is a chance for contact to break.
+
+### 2. Someone found $1,500 in five minutes — you can do it by hand in twenty
+
+In September 2026, Nick Grous, an analyst at ARK Invest, asked Meta's Muse to search the internet for money that might belong to him. In about five minutes Muse returned a list of unclaimed property registered under his name, worth over $1,500, and helped complete much of the claim paperwork. Grous then filed the official claim himself.
+
+Two things to be clear about: first, the money had **not been paid** when the story ran — government offices still have to verify and approve the claim, so finding it is not the same as receiving it. Second, the amount is self-reported and was not independently audited. But the example shows the point: the search tools are public, and the process is not hard. The steps below take about 20 minutes by hand.
+
+### 3. The three-step self-check: national first, then state by state
+
+**Step 1: List every state you have lived or worked in.** Check each one separately. Only checking your current state is the most common miss — the money usually sits in the state you left.
+
+**Step 2: Search MissingMoney.com, which covers several states at once.** This is the NAUPA-endorsed multi-state search portal, established in 1999 and free to use. Enter your name and a state you lived in to search participating state databases. If you get a match, follow the instructions to file on the state site.
+
+**Step 3: Re-check each state's own official site.** MissingMoney.com covers participating states only (49 states participate; Hawaii does not), and some records appear only in a state's own database. NAUPA's unclaimed.org has a map and links to every state's official program — click through each state you lived in.
+
+**Key exception: New York and Texas are not in MissingMoney.com.** According to third-party checks, these two states do not participate in the multi-state search — if you lived in New York or Texas, go straight to the state site (see the next section). Searching only MissingMoney.com will miss them.
+
+When searching: **try several name spellings.** State databases hold the name exactly as the original holder reported it, and one wrong letter hides the match. See Section 7 for the full list of variations.
+
+### 4. The three states with the most Chinese residents: California, New York, Texas
+
+| State | Official site | Amount held | Cost | Deadline | Payment time |
+|---|---|---|---|---|---|
+| California | claimit.ca.gov (State Controller's Office) | Over $15 billion (Controller's figure, via third-party sources) | Free | None | Simple cash claims about 30–60 days (third-party figure); by law the Controller must decide within 180 days of receiving a complete claim |
+| New York | osc.ny.gov / ouf.osc.ny.gov (Office of the State Comptroller) | Billions of dollars (Comptroller's figure) | Free | None | Most claims paid within 30 days (official site) |
+| Texas | ClaimItTexas.gov (Comptroller of Public Accounts) | Over $12.5 billion (as of Oct 30, 2026; Comptroller's figure, via third-party sources) | Free | None | No standard processing time published |
+
+**California (claimit.ca.gov):** One of the largest programs in the country. Dormancy is generally about three years (one year for payroll checks). Real estate and vehicles are not covered. Claim helpline: (800) 992-4647 (within the U.S.).
+
+**New York (osc.ny.gov):** In addition to standard claims, New York runs a Fast-Track program: for many smaller claims you file nothing at all — the state verifies ownership and mails a check. According to third-party reporting (citing an April 2026 Comptroller's report), the Fast-Track cap was raised to $5,000 in 2026, and more than 210,000 checks totaling about $48 million have been mailed since the program started in January 2025. Online claims require an SSN; if you prefer not to provide one, file by mail, and non-citizens without an SSN have an alternative path.
+
+**Texas (ClaimItTexas.gov):** Claim helpline: 800-321-2274. The Comptroller processed 107,405 claims between August 1 and October 30, 2026 (third-party figure citing the Comptroller).
+
+All three states: searching and claiming are free; the state holds property indefinitely with no deadline; claims generally require a photo ID, proof of SSN or taxpayer ID, and proof that you lived at the address on record (old bill, lease, tax form, or bank statement).
+
+### 5. Federal money: four more places — and the IRS has a three-year deadline
+
+Beyond the states, federal agencies hold unclaimed money too. One fundamental difference: **state money has no deadline, but a federal tax refund has a hard three-year deadline.**
+
+**IRS unclaimed refunds — three years, then it's gone.** If you overpaid tax but never filed, or your refund check was returned as undeliverable, the IRS holds the money for three years. Federal law says that if you don't claim it within three years of the filing deadline, it becomes property of the U.S. Treasury and cannot be recovered. Use the IRS "Where's My Refund?" tool — you'll need your SSN, filing status, and the exact refund amount. The IRS says unclaimed refunds for tax year 2021 alone exceed $1 billion (third-party figure citing the IRS). If you paid tax in a year but never filed, file that year's return first — that's what triggers the refund.
+
+**Old savings bonds — Treasury Hunt is gone, don't search for it.** The Treasury's old search tool, Treasury Hunt, ended on September 30, 2025 and no longer offers a search. The current routes are: search your state's unclaimed property program first (the Treasury now shares matured bond records with the states); if you know a specific bond exists but can't produce it, file FS Form 1048 through TreasuryDirect. The good news: bonds never expire and there is no deadline to redeem them. Paper EE and I bonds earn interest for up to 30 years.
+
+**PBGC unclaimed pensions.** If you earned a pension benefit from a private-sector employer whose plan ended and the plan couldn't find you, the benefit may have gone to the Pension Benefit Guaranty Corporation (PBGC). Search at search.pbgc.gov with your last name and the last four digits of your SSN. According to third-party reporting citing PBGC, about 60,000 people had been located but were still unpaid in the Missing Participants Program as of the end of 2025.
+
+**Department of Labor Retirement Savings Lost and Found database.** Helps locate 401(k) and pension accounts from former employers; sign in with Login.gov (third-party figure; DOL site not read directly).
+
+Separately, HUD offers an FHA mortgage insurance refund lookup (by name or case number) — worth a check if you ever had an FHA loan.
+
+### 6. After a match: documents, timing, expectations
+
+**Documents usually needed (general list; each state sets its own requirements):**
+
+- Government-issued photo ID (driver's license, state ID, or passport);
+- Proof of SSN or taxpayer ID (ITIN);
+- Proof you lived at the address on record: old utility bill, lease, tax form, or bank statement;
+- For a deceased relative: death certificate plus proof of the right to inherit (will, estate papers, or heirship declaration).
+
+**Timing:** It varies by state. New York's official site says most claims are paid within 30 days. California simple cash claims take about 30–60 days (third-party figure), with a legal maximum of 180 days for a decision. Texas publishes no standard processing time. Heir claims, large amounts, and securities take longer. **Set expectations: finding a match is step one — verification and approval take time.**
+
+**For large amounts:** California requires notarization when a cash claim totals $10,000 or more (third-party figure; confirm against the state's current guidance). States ask for more documentation on large claims, so prepare using the official checklist.
+
+### 7. For Chinese readers: name-spelling variations and high-risk scenarios
+
+**Name spelling is the most common reason Chinese readers miss a match.** The name in the database is whatever the holder reported years ago, and it may differ from your current spelling. Try all of these:
+
+- Family name and given name swapped: Zhang Wei / Wei Zhang;
+- Given name joined or split: Xiaoming / Xiao Ming / Xiao-Ming;
+- Married name, former legal name, maiden name;
+- Middle initial present or absent, hyphens, capitalization;
+- Common misspellings: Zhang / Chang, Chen / Chan, Li / Lee.
+
+Each state and each spelling variation is a separate search. Run them all rather than concluding after one "standard spelling" search.
+
+**High-risk scenarios for Chinese immigrants:**
+
+- Rental deposits: moved without leaving a forwarding address, so the landlord couldn't return the deposit;
+- Utility deposits: deposits paid when opening water, electricity, or gas service, never refunded after closing the account;
+- The first job's paper check: a paper paycheck from your first U.S. job, never cashed;
+- A small bank account gone dormant: an account opened while studying, untouched for years after graduation;
+- Credit card or insurance refunds: sent to an address you no longer live at.
+
+### 8. Avoiding scams: three red lines
+
+1. **Official channels are always free.** Searching is free, claiming is free. Anyone asking for an upfront "finder's fee," "processing fee," or "expedite fee" is running a scam. California and Texas law both cap a finder's fee at 10% of the property's value — but you don't need a finder at all; the official site does it for free.
+2. **The state will not text you a link.** The Federal Trade Commission (FTC) warns that state programs don't send text alerts with links. If you get a text or email saying "your unclaimed property is about to expire, click to claim," don't click — type the official address yourself. NAUPA and the National Association of State Treasurers state clearly that they will never contact you directly about unclaimed property.
+3. **Enter personal information only on .gov domains and missingmoney.com.** State sites are .gov; the national portal is missingmoney.com. Look-alike sites differ by a letter or two — only give your SSN and ID documents to the real official site.
+
+### 9. FAQ
+
+**Do I only need to check once?**
+No. Holders report newly dormant accounts to the state every year, so property that doesn't appear today could show up next year. Check once a year, especially after moving, changing jobs, or closing an account.
+
+**Can I check for family members?**
+Yes — state databases are public searches, so you can search under a relative's name. But the claim itself must be filed by the owner or a lawful heir; if you find a match for someone else, let them file.
+
+**I moved many times — what's the fastest way?**
+Run every state you lived in on MissingMoney.com first, then check New York and Texas directly (they're not in MissingMoney.com), then check the four federal sources in Section 5.
+
+**Do I have to pay tax on money I recover?**
+Not verified. The tax treatment of recovered principal and interest was outside this article's verification scope — consult a tax professional or IRS guidance before claiming.
+
+**I have an ITIN but no SSN — can I claim?**
+It depends on the state. New York's official site states that non-citizens without an SSN have an alternative path; for other states, check the state's current guidance or call the state office (California (800) 992-4647; Texas 800-321-2274).
+
+**Does the money lose value while the state holds it?**
+Rules on whether interest accrues during custody vary by state — check the state's site. Claim promptly once you find a match.
+
+---
+
+### Related reading
+
+The bank bonus guide covers **account opening bonuses**: 8 banks, 10 offers, up to $1,000 (/en/blog/us-bank-account-opening-bonuses). The remittance guide covers the **$50,000 quota** and why private currency swaps are off-limits (/en/blog/cross-border-remittance-pitfalls). The ITIN guide explains how to apply for an Individual Taxpayer Identification Number (/en/blog/itin-application-guide-2026). The W-8BEN guide covers **dividend withholding**: dividends from U.S. stocks are withheld at 30% by default, but the right W-8BEN form brings the U.S.-China treaty rate down to 10% (/en/blog/w8ben-dividend-withholding-guide). The 183-day guide covers **nonresident capital gains**: nonresidents generally owe no U.S. tax on capital gains, but two rules share the number 183 — one decides residency, the other decides tax (/en/blog/nonresident-capital-gains-183-day-rule). Still choosing a broker first? See the broker comparison (/en/compare/broker).
+
+
+---
+
+*This article is general information only and does not constitute tax, legal, or investment advice. Claim requirements and procedures follow the latest guidance from state official sites, the IRS, and the relevant federal agencies; consult a licensed professional for your own case. Figures verified December 1, 2026.*`,
+      zh: `### 先说结论：三句话
+
+1. **这笔钱大概率存在。** 全美无认领财产协会（NAUPA）估计，约七分之一的美国人有无人认领的财产；各州一共代管着约 700 亿美元，仅 2024 财年就返还了 44.9 亿美元。
+2. **查一遍只要 20 分钟，而且全程免费。** 先上 MissingMoney.com 一次查多个州，再去你住过的每个州的官网逐个复核——纽约州和德州不在 MissingMoney.com 里面，必须直接查州官网。
+3. **州里的钱没有截止日，联邦的钱有。** 州政府代管的财产可以一直领；但 IRS 的未领退税只有 3 年，过期就归财政部、拿不回来。
+
+按你的情况选：只想快速过一遍，看第 3 节的三步自查；住过加州、纽约或德州，看第 4 节；还想查退税、旧国债和养老金，看第 5 节；已经命中了，看第 6 节怎么办；名字拼写复杂（拼音顺序、婚后改姓），看第 7 节。
+
+### 1. 钱是怎么"丢"的：州政府代管，不是没了
+
+无人认领的财产（unclaimed property）不是丢了，而是你的钱因为联系不上你，被转交给了州政府代管。常见情形：
+
+- 银行账户多年没动、被银行关户后余额没人领；
+- 工资支票、退款支票寄到旧地址，没兑现；
+- 退租押金、utility（水电燃气）开户押金，搬家时没留新地址；
+- 保险退款、股票分红、escrow 账户余额。
+
+各州法律一般要求，账户或资产在一段无人认领的时间后（多数约 3 年，工资支票通常 1 年），持有机构必须把钱上交给州政府。州政府只是代管——所有权还是你的，你或你的继承人随时可以申领回来，多数州没有截止期限。
+
+NAUPA 的估计是：约七分之一的美国人有无人认领的财产。全美各州代管的总额约 700 亿美元，2024 财年各州共返还了 44.9 亿美元。移民群体尤其容易中招：搬过州、换过银行、换过地址，任何一个环节断了联系，钱就进了州政府的代管名单。
+
+### 2. 有人 5 分钟找到了 $1,500：你手动 20 分钟也能查
+
+2026 年 9 月，ARK Invest 的分析师 Nick Grous 让 Meta 的 Muse 帮他在网上找"可能属于我的钱"，约 5 分钟后 Muse 列出了一份登记在他名下的无人认领财产清单，总额超过 $1,500，并协助填了大部分申领表格。Grous 随后自己提交了正式申领。
+
+要说清楚两点：第一，这笔钱在报道刊发时**还没有到账**——政府部门仍需核实并批准申领，找到不等于拿到；第二，金额是当事人自述，没有独立审计。但这个例子说明了一件事：入口是公开的，查一遍并不难。下面这套流程，你手动 20 分钟就能走完。
+
+### 3. 自查三步：先全国、再逐州
+
+**第一步：列出你住过、工作过的所有州。** 每住过一个州都要单独查一遍。只查现居州是最常见的漏查——钱往往留在你搬走的那个州。
+
+**第二步：上 MissingMoney.com，一次查多个州。** 这是 NAUPA 背书的多州联合查询入口，1999 年建立，免费。输入姓名和曾居住的州，就能查参与州的数据库。命中后按指引去州官网提交申领。
+
+**第三步：去每个州的官网逐个复核。** MissingMoney.com 只覆盖参与的州（49 个州参与，夏威夷不参与），而且有些记录只出现在州自己的数据库里。NAUPA 的 unclaimed.org 有各州官方项目的地图和链接，点进你住过的州，一个一个查。
+
+**关键例外：纽约州和德州不在 MissingMoney.com 里面。** 据第三方核查，这两个州不参与多州联合查询——在纽约或德州住过的读者，必须直接去州官网查（入口见下一节），只查 MissingMoney.com 会漏掉。
+
+查的时候注意：**姓名多试几种拼写**。州政府数据库里的名字，是当年持有机构上报时的写法，拼错一个字母就查不到。具体技巧见第 7 节。
+
+### 4. 三个华人最多的州：加州、纽约、德州
+
+| 州 | 官方入口 | 持有总额 | 申领费用 | 截止期限 | 到账时间 |
+|---|---|---|---|---|---|
+| 加州 | claimit.ca.gov（加州主计长办公室） | 逾 $150 亿（主计长办公室口径，第三方转引） | 免费 | 无 | 简单现金申领约 30–60 天（第三方口径）；法律规定主计长须在收到完整申领后 180 天内决定 |
+| 纽约州 | osc.ny.gov / ouf.osc.ny.gov（纽约州主计长办公室） | 数十亿美元（州主计长办公室口径） | 免费 | 无 | 多数申领 30 天内支付（官网口径） |
+| 德州 | ClaimItTexas.gov（德州主计长办公室） | 逾 $125 亿（截至 2026-10-30，主计长办公室口径，第三方转引） | 免费 | 无 | 未公布标准处理时间 |
+
+**加州（claimit.ca.gov）：** 持有总额全美居前。休眠期一般约 3 年（工资支票 1 年）。不含房地产与车辆。申领咨询电话 (800) 992-4647（美国境内）。
+
+**纽约州（osc.ny.gov）：** 除了常规申领，还有一个 Fast-Track（快速通道）计划：小额申领不用填表，州政府核实后主动寄支票。据第三方核查（引 2026 年 4 月主计长办公室报告），2026 年快速通道的上限已提高到 $5,000，自 2025 年 1 月启动以来已寄出 21 万多张支票、约 $4,800 万。在线申领需提供 SSN；不愿提供 SSN 的须邮寄申领，没有 SSN 的非公民有替代路径。
+
+**德州（ClaimItTexas.gov）：** 申领咨询电话 800-321-2274。2026 年 8 月 1 日至 10 月 30 日，主计长办公室共处理了 107,405 宗申领（第三方转引主计长办公室口径）。
+
+三州共同点：搜索与申领全程免费；州政府无限期代管，没有截止日；申领时一般需要带照片的 ID、SSN 或纳税人识别号证明、以及能证明你住过登记地址的材料（旧账单、租约、税表或银行对账单）。
+
+### 5. 联邦的钱：另外四个地方，IRS 的有 3 年死线
+
+州政府之外，联邦机构手里也有没人领的钱。但要注意一个根本区别：**州里的钱没有截止日，联邦的退税有 3 年硬截止。**
+
+**IRS 未领退税——3 年，过期作废。** 如果你交多了税但没报税、或者退税支票因地址错误被退回，IRS 会把钱留 3 年。联邦法律规定，从报税截止日起 3 年内不申领，钱就归美国财政部、再也拿不回来。查退税用 IRS 的 "Where's My Refund?" 工具，需要 SSN、报税身份和退税的 exact 金额。IRS 称 2021 纳税年度的未领退税超过 $10 亿（第三方转引 IRS 口径）。如果你某年交了税却没报税，先把那年的税表补报了，退税才会启动。
+
+**旧储蓄国债——Treasury Hunt 已经停了，别再搜它。** 财政部的旧查询工具 Treasury Hunt 已于 2025 年 9 月 30 日终止，页面不再提供查询。现在的正确路径有两条：先查州无人认领财产项目（财政部已把到期国债记录共享给各州）；如果你确定有某张找不到了的国债，走 TreasuryDirect 的 FS Form 1048。好消息是国债永不过期、无兑付截止，纸质 EE/I 国债计息到 30 年为止。
+
+**PBGC 未领养老金。** 如果你曾在一家私营企业参加养老金计划、后来公司倒闭或计划终止、又联系不上你，养老金可能转到了联邦养老金福利担保公司（PBGC）。在 search.pbgc.gov 上用姓氏加 SSN 后 4 位就能查。据第三方转引 PBGC 报告，截至 2025 年底，Missing Participants 项目里约 6 万人已被找到但尚未领款。
+
+**劳工部 Retirement Savings Lost and Found 数据库。** 帮你找旧雇主的 401(k) 和养老金账户，用 Login.gov 登录查询（第三方口径，劳工部官网未直读）。
+
+另外，HUD 还有 FHA 按揭保险退款查询（按姓名或案件号），有过 FHA 房贷的读者可以顺带查一下。
+
+### 6. 命中之后：材料、时间与预期
+
+**申领材料（通用清单，具体以各州要求为准）：**
+
+- 带照片的身份证件（驾照、州 ID 或护照）；
+- SSN 或纳税人识别号（ITIN）的证明；
+- 能证明你住过登记地址的材料：旧水电账单、租约、税表、银行对账单；
+- 如果是帮已故亲属申领：死亡证明，以及能证明继承权的文件（遗嘱、遗产管理文件或继承人声明）。
+
+**到账时间：** 各州不同。纽约州官网称多数申领 30 天内支付；加州简单现金申领约 30–60 天（第三方口径），法律规定最长 180 天内决定；德州未公布标准处理时间。继承人申领、金额较大或涉及证券的申领通常更慢。**预期管理：找到只是第一步，核实与批准都要时间。**
+
+**如果金额很大：** 加州规定，现金申领总额 $10,000 以上须公证（第三方口径，以州官网当前指引为准）。各州对大额申领的材料要求更严，提前按官网清单准备。
+
+### 7. 华人专属：姓名拼写变体与高发场景
+
+**姓名拼写是华人最高发的漏查原因。** 数据库里的名字是当年机构上报的写法，可能和你现在的拼写不一样。查的时候把下面这些变体都试一遍：
+
+- 姓与名顺序颠倒：Zhang Wei / Wei Zhang；
+- 拼音连写与分开：Xiaoming / Xiao Ming / Xiao-Ming；
+- 婚后改姓、曾用名、maiden name；
+- 中间名首字母有无、大小写与连字符差异；
+- 常见拼写错误：Zhang / Chang，Chen / Chan，Li / Lee。
+
+每换一个州、每换一个拼写变体，都是一次独立查询。宁可多查几遍，不要只查"标准拼写"就下结论。
+
+**华人高发场景清单：**
+
+- 退租押金：搬家没留 forwarding address，房东退不回来就上交州政府；
+- utility 开户押金：水电燃气公司收的押金，销户后没退；
+- 第一份工作的 paper check：刚到美国时雇主发的纸质工资支票，没兑现就过期了；
+- 银行小额账户休眠：留学期间开的户，毕业回国后几年没动；
+- 信用卡退款、保险退款：换了地址就收不到了。
+
+### 8. 防骗：三条红线
+
+1. **官方渠道永远免费。** 搜索免费、申领免费。任何人以"代领费""手续费""加急费"为名向你预收费，就是骗局。加州和德州法律都把代领人收费上限设为财产价值的 10%——但你根本不需要代领人，自己在官网就能办。
+2. **州政府不会用短信发提醒链接。** 美国联邦贸易委员会（FTC）提醒：州政府项目不会发短信提醒你点链接。收到"你的无人认领财产即将过期，点击领取"的短信或邮件，不要点，自己输入官网地址去查。NAUPA 和全国州财政厅协会也明确表示，他们永远不会直接联系你说你有无人认领的财产。
+3. **只在 .gov 域名和 missingmoney.com 提交个人信息。** 查之前先看网址：州官网是 .gov，全国入口是 missingmoney.com。仿冒网站就差一两个字母，SSN 和身份证件只交给真正的官网。
+
+### 9. FAQ
+
+**Q：查一次就够了吗？**
+A：不够。企业每年向州政府新上报一批休眠账户，今年查不到的，明年可能出现。建议每年查一次，尤其是在搬家、换工作、关账户之后。
+
+**Q：能帮家人查吗？**
+A：可以查。州数据库是公开搜索，输入家人的名字就能查。但申领必须由本人或合法继承人提交，帮家人查到后要让本人按流程申领。
+
+**Q：搬家很多次，怎么查最高效？**
+A：先在 MissingMoney.com 上把每个住过的州都跑一遍，再去纽约州和德州官网单独查（这两个州不在 MissingMoney.com 内），最后按第 5 节查联邦的四个地方。
+
+**Q：领回来的钱要不要报税？**
+A：未核实。本金与利息的税务处理不在本次核实范围内，申领前请咨询税务专业人士或以 IRS 指引为准。
+
+**Q：没有 SSN，只有 ITIN，能申领吗？**
+A：各州要求不同。纽约州官网明确写了"无 SSN 的非公民有替代路径"；其他州请以州官网当前指引为准，或直接打州办公室电话确认（加州 (800) 992-4647，德州 800-321-2274）。
+
+**Q：钱在州政府手里会贬值吗？**
+A：各州对代管期间是否计息规定不同，具体以州官网为准。查到就尽快申领，别拖着。
+
+---
+
+### 相关阅读
+
+银行开户奖励篇讲的是**开户奖励**：8 家银行、10 个 offer，最高 $1,000 怎么拿（/zh/blog/us-bank-account-opening-bonuses）。汇款篇讲的是**跨境汇款避坑**：5 万美元额度怎么用、私下换汇为什么不能碰（/zh/blog/cross-border-remittance-pitfalls）。ITIN 篇讲的是**个人纳税人识别号申请**：没有 SSN 怎么办、W-7 表怎么填、多久能拿到（/zh/blog/itin-application-guide-2026）。W-8 篇讲的是**股息预扣**：住中国炒美股，股息默认被预扣 30%，填对 W-8BEN，中美协定把税率压到 10%（/zh/blog/w8ben-dividend-withholding-guide）。183 天篇讲的是**非居民资本利得**：非居民卖美股一般不征资本利得税，但两套 183 天规则一个定身份、一个定税，税籍才决定 30% 平税是否触发（/zh/blog/nonresident-capital-gains-183-day-rule）。想先选券商再填表，看券商对比页（/zh/compare/broker）。
+
+
+---
+
+*本文仅为一般信息分享，不构成税务、法律或投资建议。申领条件与流程以各州官网、IRS 及相关联邦机构的最新公布为准；个案请咨询持牌专业人士。数据核实日期：2026 年 12 月 1 日。*`,
+    },
+    author: 'WealthEase Team',
+    date: '2026-12-01',
+    readTime: '13 min read',
+    category: 'Basics',
+    tags: ['unclaimed property', 'MissingMoney', 'NAUPA', 'IRS refund', 'California', 'New York', 'Texas'],
+  },
+
   ...lifeGuidePosts,
 ];
