@@ -8449,5 +8449,425 @@ A：本轮 moomoo 奖励限美国居民+SSN，IBKR 推荐排除大陆居民，We
     tags: ['broker bonus', 'moomoo', 'Webull', 'Charles Schwab', 'Fidelity', 'Interactive Brokers', 'ACATS transfer', 'IRA match'],
   },
 
+  {
+    slug: 'us-digital-infrastructure-toolkit',
+    title: {
+      en: "The Cloud-Resident Digital Infrastructure Toolkit: US Phone, Address, Tax ID, Bank Account — In That Order",
+      zh: "云居民数字基建工具箱：美国手机号、地址、税号、银行账户四件套，顺序别搞反",
+    },
+    excerpt: {
+      en: "\"Cloud resident\" is not a legal status — it's a toolkit: a US phone number, a US mailing address, an ITIN, and a bank or brokerage account, built in that order for about $156–$234 a year. Why a virtual mailbox can never be your residential address (CIP rules), why Google Voice fails bank verification, and the four red lines that get accounts closed.",
+      zh: "「云居民」不是法律身份，是一套工具组合：美国手机号、收信地址、ITIN 税号、银行/券商账户，顺序是手机 → 地址 → 税号 → 账户，基础组合一年约 $156–$234。虚拟邮箱为什么只能当 mailing address、Google Voice 为什么过不了银行验证、四条合规红线一次说清。",
+    },
+    content: {
+      en: `### The short version: three sentences
+
+1. **"Cloud resident" is not a legal status — it's a toolkit.** It means living outside the US while remotely maintaining US digital infrastructure: a US phone number, a US mailing address, a tax ID (ITIN), and a bank or brokerage account. It does not change your tax residency and does not make you a US resident — both must be declared truthfully on every form.
+2. **The order is phone → address → tax ID → account.** The phone number receives every verification code, so it comes first. The address receives cards, checks, and tax forms. The ITIN fills the tax-ID field when you have no SSN. Bank and brokerage accounts come last.
+3. **The basic setup costs about $156–$234 a year.** A keep-alive phone plan runs $36–$60/year, a virtual mailbox about $120/year, plus per-letter scanning fees. The expensive mistakes are not the monthly fees — they're using the wrong address type and losing your number.
+
+### 1. The four pieces
+
+| Piece | Problem it solves | Without it |
+|---|---|---|
+| US phone number | Verification codes, support calls | Accounts locked behind SMS checks |
+| US mailing address | Receiving cards, checks, tax forms | Cards undeliverable, mail expiring |
+| ITIN | Tax forms and some bank applications without an SSN | Forms stuck at the tax-ID field |
+| Bank / brokerage account | Holding and investing USD | Money stranded offshore, costly transfers |
+
+One misconception to drop first: this toolkit is not a way to pose as a US resident. Residential address, tax residency, and citizenship must always be declared as they are. The legitimate use is making remote management of US accounts workable — for example if you previously worked or studied in the US, hold a US brokerage account, or have US-source income to report.
+
+### 2. Piece one: a US phone number — carrier number vs. VoIP
+
+Banks treat number types very differently. A real carrier number (including prepaid MVNOs) passes SMS verification almost everywhere. A VoIP number such as Google Voice is free, but many financial institutions detect and reject VoIP numbers for verification; personal Google Voice is also US-only at sign-up, one number per person, requires an existing number and identity verification, and numbers can be reclaimed after long inactivity. Fine as a backup contact, risky as your only verification channel.
+
+Two mainstream keep-alive plans (official-site prices checked Nov–Dec 2026, taxes extra): Ultra Mobile PayGo at $3/30 days (100 minutes, 100 texts, 100MB on T-Mobile's network), and Tello's entry plan at $5/30 days (300 minutes, unlimited texts, no data).
+
+For everyday and unlimited tiers beyond keep-alive plans — RedPocket's annual plan, US Mobile, Mint and Visible compared side by side — see our US phone plan comparison (/en/blog/us-phone-plan-comparison-2026).
+
+Two rules: never let payment lapse — PayGo cancels the account and number after 60 days without payment, so turn on auto-renew; and enable the SIM-change and port-out locks, which FCC rules have required all US carriers (including prepaid and MVNOs) to offer free since 2024, but which are off by default. Whether activation and Wi-Fi Calling work from your country varies by carrier and changes often — check the carrier's site before buying.
+
+### 3. Piece two: a US mailing address — receiving mail ≠ residing there
+
+Most "private US addresses" are virtual mailboxes, legally CMRAs (Commercial Mail Receiving Agencies): a company receives your mail, scans envelopes, and opens/scans or forwards on request. Opening one requires USPS Form 1583 with two IDs (one photo, one showing your address) and a witnessed signature, which can be done by video. Anytime Mailbox averages about $9.99/month (priced per location, cheapest spots $4.99); iPostal1 personal plans start at $9.99/month for 30 items, with open-and-scan at $2.25 per letter.
+
+**The critical rule: a virtual mailbox is a mailing address, never a residential address.** US bank customer-identification rules (CIP, 31 CFR 1020.220) require a real residential or business street address; a PO Box doesn't satisfy it, and CMRA addresses are flagged in postal data, so entering one as your residence is commonly rejected outright. The honest setup: residential address = where you actually live (institutions serving customers abroad accept a foreign address), mailing address = the virtual mailbox. Passing a mailbox off as a residence risks rejection, account closure, and frozen funds.
+
+### 4. Piece three: ITIN — a tax ID when you have no SSN
+
+An ITIN is a 9-digit IRS number for people who need a US tax ID but aren't eligible for an SSN. It is not work authorization or immigration status. See our ITIN application guide (/en/blog/itin-application-guide-2026) for methods and documents, and our W-8BEN guide if you have US-source income. Only get one if you have a real need — tax filing, refunds, or a bank that requires it.
+
+### 5. Piece four: bank and brokerage accounts — last, on purpose
+
+Brokerages are generally friendlier to non-residents (passport + W-8BEN is the standard combo; see our broker comparison). Banks vary the most: some serve US residents only, some accept foreign addresses, some want an ITIN and a US number. Our bank-bonus comparison (/en/blog/us-bank-account-opening-bonuses) assumes US residency for most offers — confirm eligibility first. For moving money in and out, see our cross-border remittance guide. Every institution's policy on address type, number type, and residency differs and changes; confirm current requirements on the official site before applying.
+
+### 6. Four red lines
+
+1. **Don't buy or rent numbers.** A purchased "ready-made" number means a stranger holds the keys to every account tied to it.
+2. **Don't fake residency.** Declare residential address, tax residency, and citizenship truthfully; the mailbox goes in the mailing-address field only.
+3. **Don't use account-opening agents.** Accounts opened with someone else's identity or false documents put both funds and legal liability out of your control.
+4. **Protect the cheap pieces.** Auto-renew on, SIM lock on, recovery contacts checked regularly — the two cheapest pieces are the most expensive to lose.
+
+### 7. Annual cost
+
+| Item | Minimal | Typical |
+|---|---|---|
+| Phone | PayGo $36/yr | Tello $60/yr |
+| Virtual mailbox | $120/yr | $120/yr + ~$54/yr scanning (2 letters/mo) |
+| ITIN | As needed, no annual fee | As needed, no annual fee |
+| **Total (before taxes and forwarding postage)** | **~$156/yr** | **~$234/yr** |
+
+### 8. FAQ
+
+**Can I legally maintain this from outside the US?** Holding a US number, mailbox, and ITIN is not illegal; what matters is declaring residency and tax status truthfully and following each institution's policy for customers abroad. If an institution doesn't accept non-residents, don't work around it.
+
+**Why pay for a number when Google Voice is free?** Financial institutions often reject VoIP numbers, Voice sign-up is US-only, and idle numbers can be reclaimed. $3/month buys verification codes that actually arrive.
+
+**Can a virtual mailbox receive a bank card?** Receiving mail is its job, but whether an issuer will mail a card to a CMRA address varies by institution; your residential address must still be real.
+
+**Do I need all four at once?** No. Add pieces in order as needs arise: number first, then address, ITIN when filing or banking requires it, accounts last.
+
+---
+
+### Related reading
+
+The phone piece is expanded in our US phone plan comparison (/en/blog/us-phone-plan-comparison-2026): keep-a-number at ~$30/year, light everyday use at $8/month on yearly billing, unlimited at $25. For the tax ID, see the ITIN application guide (/en/blog/itin-application-guide-2026) and the W-8BEN withholding guide (/en/blog/w8ben-dividend-withholding-guide). On the account side: our broker comparison (/en/compare/broker) and US bank account opening bonuses (/en/blog/us-bank-account-opening-bonuses); for moving money, the cross-border remittance guide (/en/blog/cross-border-remittance-pitfalls).
+
+---
+
+*General information only, not tax, legal or investment advice. No affiliate links, no account-opening agents recommended. Prices are official-site figures checked Nov–Dec 2026, taxes extra; each institution's policy on address type, number type and residency is whatever its official site currently says. Verified December 8, 2026.*`,
+      zh: `### 先说结论：三句话
+
+1. **「云居民」不是法律身份，是一套工具组合。** 民间说的云居民，指人在美国境外、但远程维护一套美国数字基础设施：一个美国手机号、一个能收信的美国地址、一个税号（ITIN）、一个银行或券商账户。它不改变你的税务居民身份，也不等于在美国居住——这两点填表时必须如实。
+2. **顺序是手机 → 地址 → 税号 → 账户。** 手机号是所有账户的验证码入口，先有；地址解决收信（银行卡、税表、支票）；ITIN 解决「没有 SSN 怎么填税号」；最后才是银行和券商。反过来做，卡在验证码和收不到卡上的人最多。
+3. **基础组合一年约 $156–$234。** 保号手机 $36–$60/年 + 虚拟邮箱约 $120/年起 + 拆信扫描费。贵不在月费，在用错地址开户被拒、号码被回收后找不回账户。
+
+按你的情况选：只想保一个美国号码收验证码，看第 2 节；纠结地址能不能开银行，看第 3 节（先看结论：邮箱地址只能当 mailing address）；没有 SSN，看第 4 节；已经有前三件、只差账户，看第 5 节；怕踩合规红线，直接看第 6 节。
+
+### 1. 四件套全景：每件解决什么问题
+
+| 件 | 解决的问题 | 没有它的后果 | 本站对应文章 |
+|---|---|---|---|
+| 美国手机号 | 收银行/券商/邮箱验证码、接客服电话 | 账户锁死在短信验证、换设备登不进去 | 本篇第 2 节 + 《美国手机卡横评》 |
+| 美国收信地址 | 收银行卡、支票、税表、政府信件 | 卡寄不到、重要信件过期作废 | 本篇第 3 节 |
+| ITIN 税号 | 无 SSN 时填税表、部分银行开户 | W-8/退税/开户表格卡在税号栏 | 《ITIN 税号申请指南（2026 版）》 |
+| 银行/券商账户 | 美元存放、投资、收款 | 钱只能躺在境外账户、汇款成本高 | 券商对比页、《美国银行开户奖励对比》 |
+
+一个常见误解先纠正：这四件套不是「办齐了就能冒充美国居民」。银行开户时问的 residential address（居住地址）、税务居民身份、国籍，必须按真实情况填。工具箱的合法用途是：在如实申报的前提下，让远程管理美国账户变得可行——比如你曾经在美工作/留学、持有美国券商账户、或有美国来源收入需要报税。
+
+### 2. 第一件：美国手机号——先分清「实体运营商号码」和「VoIP 号码」
+
+银行和券商对号码类型的态度差别很大，这是选号前最该知道的一件事：
+
+- **实体运营商号码（含 MVNO 预付卡）**：号码挂在真实运营商网络上，绝大多数机构的短信验证能过。
+- **VoIP 号码（如 Google Voice）**：免费好用，但不少金融机构会识别并拒绝 VoIP 号码做验证；而且 Google Voice 个人版仅限美国境内申请、每人一个号、需要已有号码做验证、新号还要过身份验证，长期不用号码可能被回收。它适合当备用联系方式，不适合当唯一的金融验证码入口。
+
+保号档的两个主流选择（2026 年 11–12 月官网价，税费另加）：
+
+| 方案 | 月费 | 包含 | 适合谁 |
+|---|---|---|---|
+| Ultra Mobile PayGo | $3/30 天 | 100 分钟 + 100 条短信 + 100MB（T-Mobile 网络） | 纯保号收验证码 |
+| Tello 入门档 | $5/30 天 | 300 分钟 + 无限短信、无数据（T-Mobile 网络） | 保号 + 偶尔打客服电话 |
+
+两个保号纪律：第一，**别断缴**——PayGo 官方规则是 60 天不付款账号和号码一起取消，号码没了，绑它的所有账户都要走人工找回；开自动续费。第二，**开 SIM 锁**——FCC 自 2024 年起要求所有美国运营商（含预付和 MVNO）免费提供 SIM 更换锁和号码转出锁，但默认不开启，要自己在账户设置里打开。SIM swap（换卡盗号）是美国金融账户最常见的盗号手法之一，这把锁是免费的，没有不开的理由。
+
+保号档之外的日常档、无限档，以及 RedPocket 年卡、US Mobile、Mint、Visible 的横向对比，见本站《美国手机卡横评》（/zh/blog/us-phone-plan-comparison-2026）。
+
+提醒：境外激活、Wi-Fi Calling 在你所在国家能不能用，各家官方口径不一、变化也快，买之前查官网并做好实测准备，本站不保证可用性。
+
+### 3. 第二件：美国收信地址——能收信 ≠ 能当居住地址
+
+市面上的「美国私人地址」大多是虚拟邮箱（virtual mailbox），法律本质是 CMRA（商业邮件接收代理）：一家公司替你收信、扫描信封、按需拆信扫描或转寄。开通时按 USPS 规定要交 PS Form 1583 并验证两份 ID（一份带照片、一份带住址），签名需见证（可远程音视频完成）。价格上，Anytime Mailbox 平均约 $9.99/月（按地点定价，最低的个别地点 $4.99），iPostal1 个人版 $9.99/月起（30 件/月），拆信扫描另收费（iPostal1 为 $2.25/封）。
+
+**最关键的一条：虚拟邮箱地址只能当 mailing address（邮寄地址），不能当 residential address（居住地址）。** 美国银行的客户识别规则（CIP，31 CFR 1020.220）要求个人提供真实的居住或营业街道地址，PO Box 不满足；CMRA 地址在邮政数据里有专门标记，填进居住地址栏常被系统直接拒绝。正确填法是：居住地址填你真实住的地方（支持境外客户的机构可以填境外地址），邮寄地址填虚拟邮箱。把邮箱地址冒充居住地址，轻则开户被拒，重则账户开好后被关、资金冻结核查——这是云居民圈子最常见的翻车点。
+
+选邮箱看三件事：扫描速度与收费方式（按封还是按页）、转寄回国的邮费与时效、运营商是否稳定（地址一旦绑定一堆账户，换地址的成本很高）。
+
+### 4. 第三件：ITIN——没有 SSN 时的税号
+
+ITIN（个人纳税人识别号）是 IRS 发给没有 SSN 资格、但需要美国税号的人的 9 位号码，用于报税、退税，部分银行开户也接受。注意它不是工作许可、不是移民身份，也不改变你的税务居民判定。申请方法、材料清单和避坑本站已单独写过：《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026）。如果你有美国来源收入（分红、租金、稿费），ITIN 往往要和 W-8BEN 表格配合使用，见本站 W-8 填写指南。
+
+要不要办 ITIN，取决于你有没有真实需求：只炒美股、券商已接受 W-8BEN 的，不一定需要；要报税退税、或目标银行要求税号的，再办。没有需求硬办，等于多维护一个会过期的证件。
+
+### 5. 第四件：银行与券商账户——前三件齐了再动手
+
+账户是四件套里审核最严的一件，前三件的作用就是给它打地基：
+
+- **券商**：对境外客户相对友好，护照 + W-8BEN 是标准组合，选哪家看本站券商对比页（moomoo/Webull/IBKR/Schwab）。
+- **银行**：分化最严重。有的只服务美国居住者，有的接受境外地址，有的要 ITIN + 美国手机号。开户奖励和门槛本站已盘过：《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）——但注意，奖励页的多数优惠默认美国居住者，境外读者先确认资格再谈奖励。
+- **汇款通道**：账户开好后钱怎么进出，见本站《跨境汇款避坑》——5 万美元额度、私下换汇的红线都在那篇。
+
+每家机构对地址类型、号码类型、居住地的政策都不一样且经常变，开户前去官网确认当前要求，不要照搬任何教程（包括本站）的旧结论。
+
+### 6. 合规红线：四条不要碰
+
+1. **不买号、不租号。** 买来的「成品号」「代收验证码」服务，号码控制权不在你手里，等于把所有账户的钥匙交给陌生人。
+2. **不冒充居住。** 居住地址、税务居民身份、国籍如实填；虚拟邮箱只填邮寄地址栏。
+3. **不找代开户。** 用他人身份或虚假材料开的账户，资金安全和法律责任都不在你这边。
+4. **号码和邮箱是命门。** 自动续费开好、SIM 锁打开、重要账户的恢复邮箱和手机号定期检查——四件套里最便宜的两件，丢了最贵。
+
+### 7. 一年成本账
+
+| 项目 | 低配 | 常用配 |
+|---|---|---|
+| 手机号 | PayGo $36/年 | Tello $60/年 |
+| 虚拟邮箱 | $120/年（$9.99×12） | $120/年 + 扫描约 $54/年（每月拆 2 封） |
+| ITIN | 按需，无年费 | 按需，无年费 |
+| **合计（未含税费、转寄邮费）** | **约 $156/年** | **约 $234/年** |
+
+### 8. FAQ
+
+**Q：人在中国，能合法维护这套东西吗？**
+A：持有美国手机号、虚拟邮箱、ITIN 本身不违法；关键是每个账户开户时如实申报居住地和税务身份，并遵守各机构对境外客户的政策。机构不接受境外客户的，就不要绕。
+
+**Q：Google Voice 免费，为什么还要花钱保号？**
+A：因为金融机构常拒 VoIP 号码，且 Voice 仅限美国境内申请、长期不用可能回收。$3/月的实体运营商号码买的是「验证码能收到」的确定性。
+
+**Q：虚拟邮箱地址能用来收银行卡吗？**
+A：收信本身可以（这正是它的用途），但发卡机构是否愿意把卡寄到 CMRA 地址逐家不同；居住地址栏仍须填真实地址。
+
+**Q：四件套要一次办齐吗？**
+A：不用。按需求顺序补：先有能收验证码的号码，再补地址；有报税/开户需求再办 ITIN；账户最后。
+
+---
+
+### 相关阅读
+
+手机单项的横评展开在《美国手机卡横评》（/zh/blog/us-phone-plan-comparison-2026）：保号 $30/年、日常 $8/月（年付口径）、无限 $25 三档怎么选。税号看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026），股息预扣看 W-8BEN 填写指南（/zh/blog/w8ben-dividend-withholding-guide）。账户侧：券商对比页（/zh/compare/broker）、《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）；钱怎么进出看《跨境汇款避坑》（/zh/blog/cross-border-remittance-pitfalls）。
+
+---
+
+*本文仅为一般信息分享，不构成税务、法律或投资建议；本站不挂 affiliate、不推荐代办。价格为 2026 年 11–12 月官网口径、税费另加，各机构对地址类型、号码类型与居住地的政策以官网最新公布为准。数据核实日期：2026 年 12 月 8 日。*`,
+    },
+    author: 'WealthEase Team',
+    date: '2026-12-22',
+    readTime: '12 min read',
+    category: 'Basics',
+    tags: ["cloud resident", "US phone number", "virtual mailbox", "ITIN", "CMRA", "Google Voice", "Ultra Mobile PayGo", "Tello"],
+  },
+
+  {
+    slug: 'us-phone-plan-comparison-2026',
+    title: {
+      en: "US Phone Plans Compared: Keep-a-Number $30/Year, Light Use $8/Month, Unlimited $25",
+      zh: "美国手机卡横评：保号 $30/年、日常 $8/月、无限 $25，三种需求别买错档",
+    },
+    excerpt: {
+      en: "Three different jobs, three price tiers: keep a carrier number for bank codes at $30–$60/year (RedPocket annual, Ultra PayGo, Tello), light everyday use at $8/month on yearly billing (US Mobile Light, taxes included), unlimited at $25 (Visible). Plus the activation rules nobody tells you: first activation must happen in the US, and Google Voice is a secondary number only.",
+      zh: "保号接码 $30–$60/年（RedPocket 年卡、Ultra PayGo、Tello）、在美轻量日常 $8/月年付含税（US Mobile Light）、无限流量 $25 基准价（Visible）。另有激活红线：首次激活必须在美国境内、Google Voice 只能当副号、Mint 要看续费价不要看首期价。",
+    },
+    content: {
+      en: `### The short version: match the plan to the job
+
+This is the phone-plan deep dive from our cloud-resident digital infrastructure toolkit (/en/blog/us-digital-infrastructure-toolkit), which covers the full four-piece setup and its compliance red lines; here we compare the plans themselves.
+
+For Chinese-speaking readers, a US phone plan is really three different problems:
+
+1. **Keeping a number for verification codes** (you live abroad, or already have a main line): $30–$60 a year is enough. RedPocket's eBay annual plan is about $30 per 360 days, Ultra Mobile PayGo is $3 per 30 days, Tello starts at $5 per 30 days. You're buying a real carrier number, not data.
+2. **Light everyday use in the US** (Wi-Fi at home and work, ~2GB of mobile data): US Mobile Light at $96/year paid yearly ($8/month, taxes included) or Tello Starter at $10/month. Mint's $15/month requires prepaying $180 for a year.
+3. **Heavy use, unlimited data**: Visible at $25/month ($275/year), taxes included on Verizon's network, is the benchmark. Tello Max is also $25 but plus taxes.
+
+One rule applies across all three tiers: **these carriers' terms require first activation inside the US and primary use in the US.** There is no official way to open a US carrier line remotely from abroad (Section 4). Google Voice is free but its numbers are VoIP, and bank codes often never arrive — treat it as a secondary number (Section 5).
+
+### 1. Keep-a-number plans: $30–$60 a year buys the number's identity
+
+All three are real carrier (MVNO) numbers that show up as "mobile" in line-type lookups — the core difference from Google Voice. They differ in price structure and how much attention they need:
+
+| Plan | Cost | Included | Network | Main catch |
+|---|---|---|---|---|
+| RedPocket eBay annual | ~$30/360 days | Unlimited US talk/text + 200MB/30 days | AT&T (GSMA) | eBay-only; activate within 90 days; no auto-renew — buy a renewal PIN yearly; no roaming allowance |
+| Ultra Mobile PayGo | $3/30 days ($36/360 days, +tax) | 100 min/100 texts/100MB; overage $0.03/min, $0.01/text | T-Mobile | Small allowances; line suspends if the wallet can't cover renewal, number cancelled after 60 days unpaid |
+| Tello build-your-own floor | $5/30 days ($60/yr, +tax) | 300 min + unlimited texts, no data | T-Mobile | About double the others; in return, unlimited texts and free calls to 60+ countries incl. China (counts against minutes) |
+
+**If you can activate in the US and handle a manual yearly renewal, RedPocket's annual plan is the cheapest** and unlimited talk/text is plenty for a keep-alive line. **If you'd rather not risk forgetting a renewal, Ultra PayGo or Tello auto-charge every 30 days.** Ultra's 100 texts cover pure code-receiving; Tello's unlimited texts and 300 minutes suit a number that also handles regular calls and messages — the extra ~$24/year buys not having to count.
+
+Shared caveat: Ultra and Tello terms both state you must reside in the US with primary use on the US network. Receiving codes over Wi-Fi Calling during trips abroad is an officially supported use; parking a number overseas year-round is outside what the terms promise, and carriers may restrict or terminate service. Before binding important accounts to such a number, keep a backup verification method (email or authenticator app).
+
+### 2. Light everyday plans in the US: $8–$15/month, check whether tax is included
+
+- **US Mobile Light: $10/month, or $96/year ($8/month), taxes and fees included.** 2GB with unlimited talk/text and hotspot. You can pick among three networks (Warp = Verizon, Dark Star = AT&T, Light Speed = T-Mobile) and transfer between them. The bill equals the sticker price.
+- **Tello Starter: $10/month plus taxes.** Also 2GB with unlimited talk/text, on T-Mobile. Same sticker, higher final bill. Tello's edge is flexibility: build-your-own plans from $5–$25, free calls to 60+ countries including China, change tiers any 30-day cycle.
+- **Mint Mobile 6GB: $15/month, but prepaid $180 for 12 months, plus taxes.** The most data of the three (T-Mobile network), paid for in flexibility: the $180 is gone if you move or leave mid-year. New-customer first-term pricing (December 2026: all plans $15/month on 12-month terms; 6GB at $10/month for the first 3 months) reverts to regular renewal rates — 12-month renewals run $15 (6GB), $20 (17GB), $25 (23GB), $30 (Unlimited) per month. **Judge Mint by its renewal price, not the intro price.**
+
+In one line: **2GB is enough → US Mobile Light yearly ($96 all-in). Frequent calls to China or changing needs → Tello. Certain to stay a full year and want 6GB → Mint, accepting the $180 prepay.**
+
+### 3. Unlimited: $25 is the benchmark
+
+- **Visible base: $25/month or $275/year, taxes included.** Verizon's own brand; unlimited data/talk/text, unlimited hotspot capped at 5 Mbps, 480p video, may slow during congestion (no priority data on the base tier). A HOLIDAYHACK code offered new members $19/month for 12 months in late Nov–early Dec 2026; check the site before ordering. No stores; support is in-app chat.
+- **Tello Max Unlimited: $25/month plus taxes.** 50GB of high-speed data before slowing, 10GB hotspot. Same sticker as Visible, higher bill; the offset is free calls to 60+ countries and flexible tiers.
+- **Mint Unlimited: $15/month for new customers' first 12-month term ($180 prepaid), then $30/month on 12-month renewals.** Cheap for year one, not a long-term price. May slow after 50GB; hotspot capped at 20GB.
+
+**Long term, Visible wins on price certainty. One year only and fine with prepaying, Mint's intro term is worth taking. Tello Max only pays off when unlimited data and frequent China calls stack together.**
+
+### 4. Activation and use abroad: what the official rules say
+
+1. **First activation must happen in the US.** Tello's help pages require you to be in the US, connected to a US tower, to activate or port in — eSIM included. Ultra's terms require activation on its US network first. RedPocket states eBay annual plans can only be activated inside the US. Receiving an eSIM QR code abroad is not the same as being able to activate it.
+2. **After activation, Wi-Fi Calling is the supported way to receive codes abroad.** Tello officially supports Wi-Fi Calling overseas (free, uses plan minutes, verification texts arrive), provided a US E911 address is saved in the account and the phone supports it. RedPocket's annual plan has no roaming allowance — abroad it relies on Wi-Fi Calling; paid roaming credit must be set up while still in the US.
+3. **Cellular roaming is separate and separately billed.** Tello roaming draws from Pay As You Go credit (at least $5 balance to enable, line must have been used in the US first). US Mobile Light roaming add-ons exist only on Light Speed/Dark Star. Fine for trips; not a basis for living abroad on the line, in cost or in terms.
+4. **Know the number-loss rules before binding bank accounts.** Ultra PayGo: suspended when the wallet falls short, cancelled after 60 days unpaid. Tello: number expires 30 days after a plan lapses unrenewed, and cannot be recovered. RedPocket annual: no auto-renew. Put renewal reminders on a calendar, not in your memory.
+
+We don't provide or recommend ways around activation-location or residency requirements. If you're abroad and need a US number, the realistic options are activating a keep-alive line in person on your next US trip, or using Google Voice as a stopgap with its limits understood (next section) — and confirming each financial institution's verification options before binding anything.
+
+### 5. Google Voice: free, but a secondary number only
+
+Personal Google Voice is free and fine for everyday calls and texts, with two hard limits:
+
+- **The number is VoIP.** Google's own help says some websites, such as banks, won't send texts to Voice numbers. Banks, brokers and payment apps check line type before sending codes and often refuse VoIP ranges outright — the code shows as "sent" and never exists.
+- **Setup and retention have conditions.** Personal Voice is US-only and setup requires an existing US number; numbers left unused may be reclaimed (third-party reporting puts the window at 3 months of inactivity).
+
+The sensible setup: **carrier number for banks and brokers, Google Voice as the everyday secondary number.** Order matters too — get the carrier line first, then use it to verify Voice, not the reverse.
+
+### 6. At a glance (verified 2026-12-22)
+
+| Plan | Cost | Data/allowance | Taxes | Best for |
+|---|---|---|---|---|
+| RedPocket eBay annual | ~$30/360 days | 200MB/mo, unlimited talk/text | Sales tax extra | Keep-a-number, manual renewal OK |
+| Ultra Mobile PayGo | $3/30 days | 100MB, 100 min/100 texts | Extra | Keep-a-number, auto-renew |
+| Tello $5 tier | $5/30 days | No data, 300 min + unlimited texts | Extra | Keep-a-number + China calls |
+| US Mobile Light | $10/mo, $96/yr | 2GB, unlimited talk/text | Included | Light everyday use |
+| Tello Starter | $10/mo | 2GB, unlimited talk/text | Extra | Light use + China calls/flexibility |
+| Mint 6GB | $15/mo, $180 prepaid/yr | 6GB, unlimited talk/text | Extra | Full year in US, 6GB |
+| Visible | $25/mo, $275/yr | Unlimited (may slow when busy) | Included | Heavy use, long term |
+| Tello Max | $25/mo | Unlimited (slows after 50GB) | Extra | Unlimited + China calls |
+| Google Voice | Free | VoIP number | — | Secondary number, not bank codes |
+
+### 7. FAQ
+
+**Q: I'm in China. Can I buy a US SIM, have it shipped, and activate it here?**
+A: Not under the official terms. Tello, Ultra and RedPocket all require first activation inside the US on a US tower. Third-party "activation services" are outside what we recommend — account control, renewal and recovery sit with someone else, which is exactly the wrong setup for a number bound to bank verification.
+
+**Q: Are keep-alive plans reliable for bank codes?**
+A: Carrier numbers (MVNO lines count as mobile) are far more reliable than VoIP, but no carrier can guarantee every bank accepts them — policies vary and change. Test with a small action first and keep a backup verification method.
+
+**Q: Tello and Ultra are both on T-Mobile. What's the difference?**
+A: At the keep-alive tier, Ultra's $3 buys small allowances (100/100/100MB); Tello's $5 buys unlimited texts, 300 minutes and free calls to 60+ countries. Tello also lets you rebuild your plan any cycle. Ultra wins on absolute floor price.
+
+**Q: Mint Unlimited at $15/month for a year — obvious yes?**
+A: That's a new-customer first-term price with $180 prepaid; Unlimited renews at $30/month on 12-month terms. Worth it for exactly one year in the US; for longer, compare the two-year total against Visible's $25/month taxes included.
+
+**Q: Will my China-bought phone work with these plans?**
+A: Check two things: eSIM support (China-model iPhones have none — physical SIM only) and band coverage for US carriers (T-Mobile commonly uses bands 2/4/12/66/71). Run the carrier's IMEI compatibility checker before buying, not after.
+
+---
+
+### Related reading
+
+For the full four-piece setup and the order to build it in, see the cloud-resident digital infrastructure toolkit (/en/blog/us-digital-infrastructure-toolkit): phone → address → tax ID → account. No SSN? See the ITIN application guide (/en/blog/itin-application-guide-2026). On the account side, our broker comparison (/en/compare/broker) and US bank account opening bonuses (/en/blog/us-bank-account-opening-bonuses).
+
+---
+
+*General information only, not legal or investment advice. No affiliate or referral links, no activation services recommended. Prices are December 2026 figures; promotions and terms are whatever each carrier's checkout page currently says. Verified December 22, 2026.*`,
+      zh: `### 先说结论：先分清你是哪种需求，再看价格
+
+本篇是《云居民数字基建工具箱》总纲（/zh/blog/us-digital-infrastructure-toolkit）里「美国手机号」一件的横评展开：总纲讲四件套的顺序与合规红线，本篇只比手机卡本身。
+
+美国手机卡对华人读者其实是三个完全不同的问题，买错档比买贵更常见：
+
+1. **只为保号接验证码**（人长期不在美国，或在美但另有主力号）：年成本 $30–$60 就够。RedPocket eBay 年卡约 $30/360 天最便宜，Ultra Mobile PayGo $3/30 天，Tello $5/30 天。这一档买的是「真实运营商号码」这个身份，不是流量。
+2. **在美日常轻量使用**（家里公司都有 Wi-Fi，手机流量每月 2GB 上下）：US Mobile Light 年付 $96/年（$8/月、税费全含）或 Tello Starter $10/月。Mint 的 $15/月要预付一整年 $180 才有，适合确定长期在美的人。
+3. **在美重度使用、要无限流量**：Visible $25/月（年付 $275）税费全含、Verizon 网络，是这一档的基准价；Tello Max 同样 $25 但税费另加。
+
+还有一条贯穿三档的红线，先说在前面：**这几家的官方条款都要求人在美国境内完成首次激活、主要在美国使用。** 人在海外想「远程开一张美国卡」，官方路径并不存在（第 4 节细说）。Google Voice 免费但属 VoIP 号码，银行验证码经常收不到，只能当副号（第 5 节）。
+
+### 1. 保号接码档：$30–$60/年，买的是号码身份
+
+这一档的共同点：都是真实运营商（MVNO）号码，在银行、券商的号码类型查询里显示为 mobile，而不是 VoIP——这正是它和 Google Voice 的本质区别。区别在价格结构和省心程度：
+
+| 方案 | 成本 | 包含 | 网络 | 主要代价 |
+|---|---|---|---|---|
+| RedPocket eBay 年卡 | 约 $30/360 天 | 无限美国通话短信 + 200MB/30 天 | AT&T（GSMA） | eBay 独有渠道；90 天内须激活；不自动续费，每年手动买续费 PIN；无漫游额度 |
+| Ultra Mobile PayGo | $3/30 天（$36/360 天，税费另加） | 100 分钟/100 短信/100MB，超量 $0.03/分钟、$0.01/条 | T-Mobile | 额度小，接码够用、打电话要算着；钱包余额不足停机，60 天不付款号码取消 |
+| Tello 自选最低档 | $5/30 天（$60/年，税费另加） | 300 分钟 + 无限短信，无数据 | T-Mobile | 比前两家贵一倍上下；换来的是短信无限、含 60+ 国家免费通话（含中国，计入分钟） |
+
+怎么选：**能接受每年手动续费、且人在美国能完成激活的，RedPocket 年卡最便宜**，无限通话短信对保号来说绰绰有余，200MB 数据基本用不上也不必在意。**怕忘续费丢号的选 Ultra PayGo 或 Tello**——都是按 30 天自动扣款，钱包/卡里有钱就一直续。Ultra 的 100 条短信对纯接码够用（验证码一个月很难超过 100 条），但如果这个号还要正常收发短信、打电话，Tello 的无限短信+300 分钟更从容，多花的 $24/年买的是不用算额度。
+
+一个共同提醒：三家的条款都写了须居住美国、主要在美国使用（Ultra、Tello 均有明文）。短期出差、回国探亲期间靠 Wi-Fi Calling 接码是运营商公开支持的用法；把号码长期放在海外、一年到头不在美国网络出现，不在条款承诺范围内，运营商有权限制或终止服务。重要账户的验证码绑在这个号上之前，先想清楚这个风险，至少保证账户还有邮箱或验证器 App 这条备用通道。
+
+### 2. 在美日常轻量档：$8–$15/月，先看税费含不含
+
+在美生活、流量主要走 Wi-Fi 的人，这一档三家各有算法，**比价时先分清标价含不含税**：
+
+- **US Mobile Light：$10/月，年付 $96/年（$8/月），税费全含。** 2GB + 无限通话短信 + 热点。它的另一个优势是三网可选（Warp=Verizon、Dark Star=AT&T、Light Speed=T-Mobile）还能在三网间转移——住处哪家信号好选哪家，选错了能换。账单就是标价，没有税费尾巴。
+- **Tello Starter：$10/月，税费另加。** 同样 2GB + 无限通话短信，T-Mobile 网络。标价和 US Mobile 一样，实际账单多一截税费和附加费。它的强项在别处：套餐可自选拼装（$5–$25 任意组合）、含 60+ 国家免费通话（含中国）、30 天周期随时改档。常给国内打电话、或用量忽高忽低的人，Tello 的灵活性值这个差价。
+- **Mint Mobile 6GB：$15/月，但要预付 12 个月共 $180，税费另加。** T-Mobile 网络，6GB 是三家里流量最多的。代价是现金流和灵活性：$180 一次付清，中途搬家、回国、换运营商都退不回来（预付的本质）。新客首期有优惠价（12 个月全档 $15/月、3 个月 6GB $10/月，2026 年 12 月官网口径），但续费回到常规价：12 个月续费 6GB $15、17GB $20、23GB $25、Unlimited $30（每月）。**看 Mint 一定要看续费价，不要只看首期价。**
+
+一句话：**流量 2GB 够用选 US Mobile Light 年付（$96 含税，全年最省心）；常打中国电话或想随时改档选 Tello；确定在美住满一年且流量要 6GB 选 Mint，但接受预付 $180。**
+
+### 3. 无限流量档：$25 是基准价
+
+- **Visible 基础档：$25/月或 $275/年，税费全含。** Verizon 自有品牌，无限数据/通话/短信，热点无限但限速 5Mbps，视频 480p，网络拥堵时可能被降速（基础档没有优先权）。2026 年 11 月底到 12 月初新客有 HOLIDAYHACK 码 $19/月×12 个月，是否还有效下单前看官网。没有实体店，客服走 App 内聊天。
+- **Tello Max Unlimited：$25/月，税费另加。** 50GB 高速流量后降速，热点 10GB。标价同为 $25，实际比 Visible 贵一截税费；优势仍是 60+ 国家免费通话和随时改档。
+- **Mint Unlimited：新客 12 个月首期 $15/月（$180 预付），续费 $30/月（12 个月档）。** 首年确实便宜，但这是首期价不是长期价；第二年按 $30/月算，比 Visible 贵。超 50GB 可能降速，热点上限 20GB。
+
+这一档的判断很简单：**长期用选 Visible（$25 含税、无预付锁定）；只打算用一年、能接受预付，Mint 新客首期价可以薅；Tello Max 只在「无限流量+常打中国」两个需求叠加时才划算。**
+
+### 4. 激活与海外使用：官方规则长什么样
+
+这是中文社区信息最混乱的一块，把官方口径一次说清：
+
+1. **首次激活必须在美国境内。** Tello 帮助页明文：激活和携号转入都须人在美国、连上美国基站，eSIM 同样；Ultra 条款要求先在美国网络激活；RedPocket 官方称 eBay 年卡激活只能在美国境内完成。人在海外收到 eSIM 二维码，不等于能激活。
+2. **激活后出国，靠 Wi-Fi Calling 接码是正道。** Tello 官方支持海外 Wi-Fi Calling（免费、计入套餐分钟，验证码短信可正常接收），前提是账户里先填好美国 E911 紧急地址、手机支持并开启 Wi-Fi Calling。RedPocket 年卡无漫游额度，海外主要靠 Wi-Fi Calling；要漫游须另购 credit 且必须在美时预先开启，到了海外再开来不及。
+3. **国际漫游（连当地基站）是另一回事**，要单独开、单独计费：Tello 漫游从 PAYG 余额扣费（开漫游需余额至少 $5，且线路须先在美使用过）；US Mobile Light 档漫游只能在 Light Speed/Dark Star 网络另购。短期旅行可以，长期驻外靠漫游既贵也不符合「主要在美国使用」的条款。
+4. **丢号规则看清再绑重要账户。** Ultra PayGo 钱包不足停机、60 天不付款号码取消；Tello 套餐到期不续，30 天后号码过期且不可恢复；RedPocket 年卡不自动续费，忘了买续费 PIN 就断。绑银行验证码的号，续费提醒要设在日历上，不要靠记忆。
+
+本站不提供、也不推荐任何绕过激活地或居住要求的办法。人在海外又确实需要美国号码的，现实选项是：下次赴美时当面激活一张保号卡带走，或先用 Google Voice 等副号过渡（接受它的局限，见下节），重要金融账户的验证方式逐家确认后再绑定。
+
+### 5. Google Voice：免费，但只能当副号
+
+Google Voice 个人版免费、给一个美国号码，日常通话短信都好用，但两个硬伤决定了它不能当主力号：
+
+- **号码类型是 VoIP。** Google 官方帮助自己写明：有些网站（如银行）不会给 Voice 号码发短信。银行、券商、支付 App 在发验证码前会查号码类型，VoIP 段经常被直接拒绝——表现为「显示已发送、实际永远收不到」。
+- **开通和持有都有门槛。** 个人版仅美国可用，开通需已有美国号码验证；长期不用号码可能被回收（第三方口径为 3 个月不用后进入回收流程）。
+
+合理定位：**运营商号码绑银行券商等重要账户，Google Voice 做日常副号**（注册非敏感服务、对外留号、打美国国内电话）。顺序上也是先有运营商号码、再用它验证开通 Voice，反过来走不通。
+
+### 6. 一张表看完（2026-12-22 核实）
+
+| 方案 | 成本 | 流量/额度 | 税费 | 适合谁 |
+|---|---|---|---|---|
+| RedPocket eBay 年卡 | 约 $30/360 天 | 200MB/月，无限通话短信 | eBay 另计销售税 | 保号接码、能手动续费 |
+| Ultra Mobile PayGo | $3/30 天 | 100MB，100 分钟/100 短信 | 另加 | 保号接码、怕忘续费 |
+| Tello $5 档 | $5/30 天 | 无数据，300 分钟+无限短信 | 另加 | 保号+常打中国 |
+| US Mobile Light | $10/月，年付 $96 | 2GB，无限通话短信 | 全含 | 在美轻量日常 |
+| Tello Starter | $10/月 | 2GB，无限通话短信 | 另加 | 轻量+常打中国/常改档 |
+| Mint 6GB | $15/月，预付 $180/年 | 6GB，无限通话短信 | 另加 | 在美满一年、流量 6GB |
+| Visible | $25/月，年付 $275 | 无限（拥堵可能降速） | 全含 | 在美重度、长期用 |
+| Tello Max | $25/月 | 无限（50GB 后降速） | 另加 | 无限+常打中国 |
+| Google Voice | 免费 | VoIP 号码 | — | 副号，非银行验证码 |
+
+### 7. FAQ
+
+**Q：我人在中国，能直接买一张美国卡寄过来激活吗？**
+A：按官方条款不能。Tello、Ultra、RedPocket 都要求首次激活在美国境内、连美国基站。市面上的代激活服务不在本站推荐范围——号码的账户控制权、续费和找回都在别人手里，绑了银行验证码风险更大。
+
+**Q：保号卡接银行验证码靠谱吗？**
+A：运营商号码（MVNO 也是 mobile 类型）比 VoIP 靠谱得多，但没有任何一家能保证所有银行都接受——各机构政策不一、会变。绑定前先小额测试，并保留邮箱/验证器等备用验证方式。
+
+**Q：Tello 和 Ultra 都在 T-Mobile 网络，区别在哪？**
+A：保号档比：Ultra $3 额度小（100/100/100MB），Tello $5 短信无限、300 分钟且含 60+ 国家免费通话。日常档 Tello 还能自选拼装、随时改档。Ultra 赢在纯保号的绝对低价。
+
+**Q：Mint 首年 $15/月无限流量，是不是闭眼入？**
+A：那是新客首期价，要预付 $180，且续费 Unlimited 是 $30/月（12 个月档）。只用一年、确定不中途离开美国可以考虑；长期用把两年总价算完再和 Visible $25/月含税比。
+
+**Q：手机是国行版，能用这些卡吗？**
+A：先查两件事：手机是否支持 eSIM（国行 iPhone 无 eSIM，只能用实体 SIM），以及频段是否覆盖美国运营商（T-Mobile 常用 Band 2/4/12/66/71 等）。下单前用运营商官网的 IMEI 兼容查询确认，不要先买卡再试。
+
+---
+
+### 相关阅读
+
+四件套全景与顺序看总纲《云居民数字基建工具箱》（/zh/blog/us-digital-infrastructure-toolkit）：手机 → 地址 → 税号 → 账户。没有 SSN 的看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026）；账户侧看券商对比页（/zh/compare/broker）和《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）。
+
+---
+
+*本文仅为一般信息分享，不构成法律或投资建议；本站不挂 affiliate、不提供推荐链接、不推荐代办。价格为 2026 年 12 月口径，促销与条款以各运营商官网结账页为准。数据核实日期：2026 年 12 月 22 日。*`,
+    },
+    author: 'WealthEase Team',
+    date: '2026-12-22',
+    readTime: '13 min read',
+    category: 'Basics',
+    tags: ["US phone plan", "RedPocket", "Ultra Mobile PayGo", "Tello", "US Mobile", "Mint Mobile", "Visible", "Google Voice", "eSIM"],
+  },
+
   ...lifeGuidePosts,
 ];
