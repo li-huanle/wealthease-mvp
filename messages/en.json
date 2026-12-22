@@ -1653,7 +1653,7 @@
   "brokerCompare": {
     "title": "Best Brokerage Accounts for Chinese Americans in 2026: Fees, Requirements, and Bonuses Compared",
     "subtitle": "Check whether you can open an account before comparing fees. Commissions are all $0 now; what actually differs is identity requirements, Chinese-language support, and sign-up bonuses.",
-    "lastUpdated": "Fees and bonuses checked 2026-10-13. Bonuses rotate often; the broker's official site is the final source.",
+    "lastUpdated": "Fees and bonuses checked 2026-12-15. Bonuses rotate often; the broker’s official site is the final source. See the year-end update on our blog (/en/blog/broker-bonuses-year-end-2026).",
     "disclosure": "This page summarizes public information and is not investment advice. No affiliate links; informational roundup only.",
     "positioning": {
       "title": "One-line positioning",
@@ -1748,11 +1748,15 @@
         },
         {
           "name": "Interactive Brokers",
-          "desc": "Most international, multi-country onboarding; non-US tax residents use W-8BEN."
+          "desc": "Most international, multi-country onboarding; non-US tax residents use W-8BEN. Note: the referral bonus program excludes mainland China residents."
         },
         {
-          "name": "moomoo / Webull (US-licensed brokers)",
-          "desc": "Generally require SSN/ITIN."
+          "name": "moomoo",
+          "desc": "US tax residents use an SSN; non-US tax residents can open with a passport, but mainland China passports need additional overseas ID (green card / work or student visa / Hong Kong ID, etc.) and a non-mainland overseas address proof. The current bonus is US residents + SSN only — being able to open an account is not the same as being bonus-eligible."
+        },
+        {
+          "name": "Webull",
+          "desc": "Accepts SSN or ITIN, but requires US permanent residency or a listed visa (E1/E2/E3/F1/H1B/TN1/O1/L1) and a US residential address. F-1 students are included."
         }
       ]
     },
@@ -1762,15 +1766,23 @@
       "items": [
         {
           "name": "moomoo",
-          "desc": "Tiered NVDA stock rewards by net deposit: $500→$30, $2,000→$100, $10,000→$200, $50,000→$400, $100,000→$1,000; promotional 8.1% APY on idle cash. Third-party roundups say the offer runs through 2026-12-31 — confirm on moomoo's site."
+          "desc": "Tiered NVDA stock by net deposit: $500→$30, $2,000→$100, $10,000→$200, $50,000→$400, $100,000→$1,000 (assets held 60–180 days), through 2026-12-31 with deposits settled by then; a $100 net deposit also earns $100 in trading coupons (not cash), and ACAT transfers earn a 3% match capped at $600. The 8.1% APY on idle cash is 3.85% base (variable) + 4.25% booster for 60 days on up to $20,000. Bonus limited to US residents + SSN."
         },
         {
           "name": "Webull",
-          "desc": "Current new-customer offer (limited-time): first deposit of $100+ earns 10 fractional shares + 1 month of Webull Premium on account opening; Premium cash-management promo at 5.0% APY (3.6% + 1.4% 30-day booster, up to $10,000). 3.5% match on IRA contributions (Premium required), 1% on IRA transfers. The earlier 12-share offer is no longer listed — confirm current terms on Webull's site."
+          "desc": "First deposit of $100+ earns 10 fractional shares (98% odds each is $3 — realistically ~$30) + 1 month of Premium, through 2027-01-06. 2% ACATS transfer match on $2,000+ between 2026-11-11 and 12-31, capped at $5,000, paid over 36 months with funds required to stay. IRA contribution match 3.5% with Premium / 1% without (through 2026-12-31); IRA transfer match 1% capped at $2,500; Premium must be kept 1 year and matched funds 5 years. Cash up to 5.25% APY requires Premium; standard rate 0.5%."
         },
         {
-          "name": "Schwab / Fidelity / IBKR",
-          "desc": "No large standing sign-up bonuses (IBKR has a referral program; Schwab runs occasional offers)."
+          "name": "Charles Schwab",
+          "desc": "$50 in stock for a $50 deposit within 30 days (Starter Kit); referral deposits of $25,000/$50,000/$100,000/$500,000 within 45 days earn $100/$300/$500/$1,000. We do not provide referral links."
+        },
+        {
+          "name": "Fidelity",
+          "desc": "No public sign-up bonus right now; the historical $100 offer has ended. Its strengths are retirement accounts and money-market cash management."
+        },
+        {
+          "name": "Interactive Brokers",
+          "desc": "Referral: $1 of IBKR stock per $300 of net deposits in year one, capped at $1,000 (requires $300,000), each grant locked for a year, IRAs excluded, and mainland China residents excluded from the referral program."
         }
       ],
       "compliance": "Compliance note: this page only summarizes publicly available offers; it does not promote rebates."
@@ -1817,7 +1829,7 @@
         },
         {
           "q": "moomoo vs Webull: which has the better sign-up bonus?",
-          "a": "Both lead on new-customer offers: moomoo gives tiered NVDA stock (up to ~$1,000) plus 8.1% APY on idle cash; Webull gives 10 fractional shares on a $100+ first deposit plus a 3.5% IRA contribution match (Premium required). Bonuses rotate fast — check official terms."
+          "a": "As of 2026-12-15: moomoo gives tiered NVDA stock up to $1,000 through December 31, US residents + SSN only; Webull gives 10 fractional shares on a $100+ first deposit (realistically ~$30) through January 6, 2027, plus a 2% transfer match through December 31. See the year-end broker bonus update on our blog. Bonuses rotate fast — check official terms."
         },
         {
           "q": "Can non-US tax residents open a US brokerage account?",

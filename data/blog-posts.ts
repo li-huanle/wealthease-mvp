@@ -8283,5 +8283,171 @@ A：各州对代管期间是否计息规定不同，具体以州官网为准。�
     tags: ['unclaimed property', 'MissingMoney', 'NAUPA', 'IRS refund', 'California', 'New York', 'Texas'],
   },
 
+  {
+    slug: 'broker-bonuses-year-end-2026',
+    title: {
+      en: 'Broker Sign-Up Bonuses, Year-End 2026: moomoo Ends Dec 31, Webull Shares Are Worth ~$30',
+      zh: '券商开户奖励年底更新：moomoo 12 月 31 日截止、Webull 碎股其实约值 $30',
+    },
+    excerpt: {
+      en: 'Two deadlines fall on December 31, 2026: moomoo\'s deposit-for-NVDA-stock offer (up to $1,000) and Webull\'s 2% transfer match. Webull\'s 10 fractional shares are realistically worth about $30 (98% odds each is $3). Also inside: moomoo trading coupons and 3% ACAT match, the 8.1% APY fine print, Webull IRA match strings, Schwab/Fidelity/IBKR bonus math, and eligibility first if you have no SSN.',
+      zh: '两个截止日是 12 月 31 日：moomoo 入金送 NVDA 股票（最高 $1,000）和 Webull 2% 转户 match 都到 2026 年 12 月 31 日为止。Webull 的 10 只碎股现实价值约 $30（每只 98% 概率是 $3）。另有 moomoo 交易券与 ACAT 3%、8.1% APY 的构成、Webull IRA match 的尾巴、Schwab/Fidelity/IBKR 的奖励账，以及没有 SSN 先看门槛。',
+    },
+    content: {
+      en: `### The short version: three things to check before year-end
+
+1. **Two deadlines fall on December 31, 2026.** moomoo's deposit-for-NVDA-stock offer (up to $1,000) and Webull's 2% transfer match both end December 31. Deposits must settle by then — don't leave funding to the last days.
+2. **Webull's free shares are realistically worth about $30.** The standard offer is 10 fractional shares, and the terms state a 98% chance each is worth $3. The 12-share version comes from specific promotional links adding 2 extra shares.
+3. **Fees haven't changed; bonuses and eligibility have.** US stock/ETF commissions are $0 at all five brokers; options are $0 at moomoo/Webull and $0.65/contract at Schwab/Fidelity/IBKR Lite. What matters is eligibility — moomoo's current bonus is US residents with an SSN only, and IBKR's referral program excludes mainland China residents.
+
+### 1. moomoo: same tiers, December 31 deadline, capped 8.1% APY
+
+Net deposits earn NVDA stock: $500→$30, $2,000→$100, $10,000→$200, $50,000→$400, $100,000→$1,000, with asset-maintenance periods of 60/60/120/120/180 days. That's a 6% return at the $500 tier thinning to about 1% at the top. New this round: a $100 net deposit also earns $100 in trading coupons (10 × $10 — coupons, not cash), and ACAT transfers earn a 3% match capped at $600, also through December 31.
+
+The 8.1% APY on idle cash is a 3.85% base rate (variable, December figure) plus a 4.25% booster, for 60 days on up to $20,000. After the booster, the base rate continues only for moomoo engine members. This bonus is limited to US residents aged 18+ with a valid SSN.
+
+### 2. Webull: ~$30 in shares, 2% transfer match over 36 months, IRA match with strings
+
+**New-customer shares.** A first deposit of $100+ earns 10 fractional shares plus one month of Premium, extended to January 6, 2027, unlocking after a 2-day hold. Each share is $3–$300 with 98% odds of $3 — plan on about $30.
+
+**2% transfer match.** ACATS transfers between November 11 and December 31, 2026 earn a 2% match on net transfers of $2,000+, capped at $5,000, paid in 36 equal monthly installments with funds required to stay until payouts finish. That's roughly 0.67% a year for moving in and staying three years.
+
+**IRA match.** Premium members ($3.99/month) get a 3.5% match on IRA contributions; non-members get 1% through December 31. The transfer/rollover match is now 1% capped at $2,500 through December 31 — down from the 3% we reported in October. Premium must be kept for a year and matched funds for five years, with clawbacks for leaving early. Cash earns up to 5.25% APY with Premium (3.85% + 1.4% booster); the standard rate is 0.5%.
+
+### 3. Schwab, Fidelity, IBKR: small or no bonuses, different math
+
+- **Charles Schwab**: $50 in stock for a $50 deposit within 30 days (Starter Kit); referral deposits of $25,000/$50,000/$100,000/$500,000 within 45 days earn $100/$300/$500/$1,000. We don't provide referral links.
+- **Fidelity**: no public sign-up bonus right now; the historical $100 offer has ended.
+- **Interactive Brokers**: through a client referral link, $1 of IBKR stock per $300 of net deposits in year one (0.33%), capped at $1,000, each grant locked for a year, IRAs excluded, and mainland China residents excluded from the referral program. A $10,000 deposit earns about $33 in stock — a sweetener, not a reason to choose a broker.
+
+### 4. Eligibility first if you have no SSN
+
+Webull accepts an SSN or ITIN but requires US permanent residency or a listed visa (E1/E2/E3/F1/H1B/TN1/O1/L1) and a US residential address. moomoo's US tax-resident accounts require an SSN; non-US tax residents can open with a passport, but mainland China passports need additional overseas ID and a non-mainland overseas address proof — and the current bonus is US-resident/SSN only regardless. IBKR remains the default for non-US tax residents via W-8BEN. Schwab and Fidelity standard accounts generally require an SSN and US residential address. See our ITIN guide and W-8BEN guide for the paperwork.
+
+### 5. Summary table (verified 2026-12-15)
+
+| Broker | New-customer bonus | Deadline | Main cost / condition |
+|---|---|---|---|
+| moomoo | NVDA stock from a $500 deposit, up to $1,000; $100 in trading coupons on a $100 deposit; 8.1% APY (60 days, up to $20,000) | 2026-12-31 | US residents + SSN only; assets held 60–180 days |
+| Webull | 10 fractional shares on $100 (realistically ~$30); 2% transfer match up to $5,000; IRA contribution match up to 3.5% | Shares 2027-01-06; transfer/IRA transfer 2026-12-31 | Transfer match paid over 36 months; IRA match needs Premium 1 year + 5-year hold |
+| Schwab | $50 stock on a $50 deposit; referral deposits up to $1,000 | Not published | Referral needs $25,000+ within 45 days |
+| Fidelity | No public bonus | — | — |
+| IBKR | Referral: $1 of stock per $300 deposited, up to $1,000 | Not published | Stock locked 1 year; mainland China residents excluded; IRAs excluded |
+
+### 6. FAQ
+
+**Can I still make the December 31 deadlines?** moomoo deposits must settle by December 31 and Webull transfers must meet the offer's settlement terms. ACH and ACATS take several business days; starting in the final week risks missing out.
+
+**Are bonuses taxable?** Broker bonuses are generally reported as income, possibly on Form 1099. Follow the tax forms your broker issues; this is not tax advice.
+
+**I'm in mainland China — which bonuses can I get?** moomoo's current bonus requires US residency plus SSN, IBKR's referral excludes mainland residents, and Webull requires US permanent residency or a listed visa. Being able to open an account and being eligible for its bonus are different things.
+
+---
+
+---
+
+### Related reading
+
+Start with our broker comparison page (/en/compare/broker) for the full fee and eligibility table. No SSN yet? See the ITIN application guide (/en/blog/itin-application-guide-2026) and the W-8BEN guide (/en/blog/w8ben-dividend-withholding-guide). Bank-side bonuses are covered in the US bank account bonuses guide (/en/blog/us-bank-account-opening-bonuses).
+
+---
+
+*This article is general information only, not investment, tax, or legal advice. We carry no affiliate or referral links. Bonus terms, eligibility, and deadlines are per each broker's official site. Data verified December 15, 2026.*`,
+      zh: `### 先说结论：年底这波奖励，看三件事
+
+1. **两个截止日是 12 月 31 日。** moomoo 的入金送 NVDA 股票（最高 $1,000）和 Webull 的 2% 转户 match 都到 2026 年 12 月 31 日为止。想赶这波的，入金要预留到账结算时间，不要压线。
+2. **Webull 的碎股现实价值约 $30，不是「12 只至少 $36」。** 标准活动是 10 只碎股，条款里写明每只 98% 概率是 $3。12 只的版本是特定推广链接多给 2 只，普通入口就是 10 只。
+3. **费率没变，变的是奖励和门槛口径。** 5 家美股/ETF 佣金仍是 $0；期权 moomoo/Webull $0、Schwab/Fidelity/IBKR Lite $0.65/张。真正要核对的是你符不符合资格——moomoo 本轮奖励只限美国居民 + SSN，IBKR 推荐计划把中国大陆居民排除在外。
+
+按你的情况选：有 SSN、能入金 $500 以上，看 moomoo（第 1 节）；已有券商账户想搬家，看 Webull 2% 转户（第 2 节）；在攒 IRA，看 Webull 的 match 但先算 Premium 账（第 2 节）；只想开个长期账户不在乎奖励，看 Schwab/Fidelity/IBKR（第 3 节）；没有 SSN，先看第 4 节门槛，别被奖励标题带跑。
+
+### 1. moomoo：阶梯没变，12 月 31 日截止，8.1% 有上限
+
+入金送 NVDA 股票的阶梯和 10 月时一样，本轮活动期是 12 月 1 日到 12 月 31 日，入金须在 12 月 31 日前到账结算：
+
+| 净入金 | NVDA 股票 | 资产维持期 | 相当于回报率 |
+|---|---|---|---|
+| $500 | $30 | 60 天 | 6% |
+| $2,000 | $100 | 60 天 | 5% |
+| $10,000 | $200 | 120 天 | 2% |
+| $50,000 | $400 | 120 天 | 0.8% |
+| $100,000 | $1,000 | 180 天 | 1% |
+
+两个新东西：一是净入金 $100 另有 $100 交易券（10 张 $10 券）——注意是交易券不是现金，使用条件看条款；二是转户（ACAT）3% match、上限 $600，同样到 12 月 31 日。
+
+闲置现金 8.1% APY 还在，但要看清构成：12 月口径是基础利率 3.85%（浮动）+ 4.25% 奖励利率，激活后 60 天、只覆盖前 $20,000。60 天后基础利率只有 moomoo engine 会员能继续享，非会员回落到标准低利率。把 $20,000 放满 60 天，8.1% 和普通货币基金的差价也就几十美元量级——是添头，不是开户理由。
+
+资格红线：本轮奖励活动仅限美国居民、有效 SSN、18 岁以上。用护照开的非美国税务居民账户拿不到这波奖励（门槛见第 4 节）。
+
+### 2. Webull：碎股约 $30、转户 2% 分 36 个月、IRA match 要算 Premium 账
+
+**新客碎股。** 首次入金 $100 以上得 10 只碎股 + 1 个月 Premium，活动延到 2027 年 1 月 6 日，入金保持 2 天解锁。碎股每只 $3–$300，但条款概率表写得很清楚：98% 是 $3。10 只全中 $3 就是 $30，期望值约 $33。按 $30 做心理预期，多了算运气。
+
+**转户 2% match。** 这是年底最大的一笔：11 月 11 日到 12 月 31 日期间用 ACATS 从其他券商转入，净额 $2,000 起，match 2%、上限 $5,000（转入 $250,000 封顶）。代价是分 36 个月等额发放、资金须留存到发放完毕——简单年化约 0.67%，本质是「搬家并住满三年」的租金。三年内可能搬走或大额出金的，这笔钱要打折看。
+
+**IRA match。** Premium 会员（$3.99/月）供款 match 3.5%，非会员 1%（到 12 月 31 日）；转户/rollover match 已从 10 月时的 3% 降到 1%、上限 $2,500（到 12 月 31 日）。注意尾巴：Premium 要保持满 1 年、匹配资金留存 5 年，提前退出按比例扣回。供款 match 适合本来就打算长期把 IRA 放 Webull 的人，为 match 临时搬家不划算。
+
+**现金利率。** 最高 5.25% APY = Premium 的 3.85% + 1.4% 奖励利率（入金 $0.01 激活）；非 Premium 基础只有 0.5%。和 moomoo 一样，标题利率都绑着会员或期限。
+
+### 3. Schwab / Fidelity / IBKR：奖励小或没有，但各有各的账
+
+- **Charles Schwab**：新户入金 $50（开户 30 天内）得 $50 股票（Starter Kit）；用现有客户推荐链接开户、45 天内净入金 $25,000/$50,000/$100,000/$500,000，分别得 $100/$300/$500/$1,000——回报率 0.2%–0.6%，只适合本来就要搬大额资产的人。两项能否叠加开户前确认。本站不提供推荐链接。
+- **Fidelity**：当前没有公开开户奖励，历史上的 $100 活动已结束。它的卖点从来不是奖励，是退休账户和货币基金现金管理。
+- **Interactive Brokers**：经现有客户链接开户，首年净入金每 $300 得 $1 IBKR 股票（0.33%），上限 $1,000 需要入金 $300,000，每批股票锁定 1 年，IRA 不参加。**中国大陆居民被排除在推荐计划之外**——大陆读者看到「IBKR 送 $1,000」的标题可以直接跳过。入金 $10,000 约得 $33 股票，这是添头不是理由；选 IBKR 的理由仍是跨境和多市场。
+
+### 4. 门槛先行：没有 SSN 的人看这里
+
+奖励再大，开不了户等于零。2026 年 12 月口径：
+
+- **Webull**：接受 SSN 或 ITIN，但须是美国永久居民或指定签证持有者（E1/E2/E3/F1/H1B/TN1/O1/L1）并有美国居住地址。F-1 学生在列，这是它对留学生友好的地方。
+- **moomoo**：美国税务居民用 SSN；非美国税务居民可用护照开户，但中国大陆护照须另附海外身份证明（绿卡、工作签证、学生签证、香港身份证等）和非大陆的海外地址证明。且本轮奖励活动只限美国居民 + SSN——能开户不等于能拿奖励。
+- **IBKR**：多国居民可开户、非美国税务居民走 W-8BEN，仍是没 SSN 时的默认选项；但推荐奖励不含大陆居民（见第 3 节）。
+- **Schwab / Fidelity**：标准账户一般要求 SSN + 美国居住地址；Schwab 另有国际账户面向特定国家居民，资格以官网为准。
+
+税号和表格的实操本站写过：《ITIN 税号申请指南（2026 版）》、W-8BEN 填写指南。
+
+### 5. 一张表看完（2026-12-15 核实）
+
+| 券商 | 新客奖励 | 截止 | 主要代价/条件 |
+|---|---|---|---|
+| moomoo | 入金 $500 起送 NVDA 股票，最高 $1,000；$100 入金另有 $100 交易券；8.1% APY（60 天、上限 $20,000） | 2026-12-31 | 仅美国居民+SSN；资产维持 60–180 天 |
+| Webull | 入金 $100 得 10 只碎股（现实约 $30）；转户 2% match 上限 $5,000；IRA 供款 match 最高 3.5% | 碎股 2027-01-06；转户/IRA 转户 2026-12-31 | 转户分 36 个月发放；IRA match 绑 Premium 1 年+留存 5 年 |
+| Schwab | 入金 $50 得 $50 股票；推荐入金最高 $1,000 | 未公布 | 推荐须 $25,000 起、45 天内 |
+| Fidelity | 无公开奖励 | — | — |
+| IBKR | 推荐入金每 $300 得 $1 股票，上限 $1,000 | 未公布 | 股票锁定 1 年；大陆居民排除；IRA 不参加 |
+
+### 6. FAQ
+
+**Q：12 月 31 日前入金来得及吗？**
+A：moomoo 要求入金在 12 月 31 日前到账结算，Webull 转户要求在活动期内发起并满足结算要求。ACH 和 ACATS 都需要数个工作日，最后一周操作有赶不上的风险，条款以官网为准。
+
+**Q：奖励要交税吗？**
+A：券商奖励通常按收入申报，可能收到 1099 表格；具体以券商出具的税表和你的税务身份为准，本站不提供税务建议。
+
+**Q：为了奖励开多个账户值得吗？**
+A：先算维持期和机会成本：moomoo $500 档 6% 但锁 60 天，Webull 转户 2% 要住满三年。小额档当添头可以，为奖励大额搬家前先想清楚这笔钱三年内动不动。
+
+**Q：人在中国大陆，能拿哪家的奖励？**
+A：本轮 moomoo 奖励限美国居民+SSN，IBKR 推荐排除大陆居民，Webull 须美国永久居民或指定签证。能开户的路径（IBKR、moomoo 非居民账户）和能拿奖励是两回事，别混。
+
+---
+
+---
+
+### 相关阅读
+
+选券商先看本站券商对比页（/zh/compare/broker）的费率与门槛全表。没有 SSN 的，先看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026）和 W-8BEN 填写指南（/zh/blog/w8ben-dividend-withholding-guide）。银行侧的开户奖励在《美国银行开户奖励》篇（/zh/blog/us-bank-account-opening-bonuses）。
+
+---
+
+*本文仅为一般信息分享，不构成投资、税务或法律建议；本站不挂 affiliate、不提供推荐链接。奖励条款、资格与截止日以各券商官网最新公布为准。数据核实日期：2026 年 12 月 15 日。*`,
+    },
+    author: 'WealthEase Team',
+    date: '2026-12-22',
+    readTime: '10 min read',
+    category: 'Investing',
+    tags: ['broker bonus', 'moomoo', 'Webull', 'Charles Schwab', 'Fidelity', 'Interactive Brokers', 'ACATS transfer', 'IRA match'],
+  },
+
   ...lifeGuidePosts,
 ];
