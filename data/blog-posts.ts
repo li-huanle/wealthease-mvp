@@ -3007,7 +3007,7 @@ Start small, stay consistent, and watch your wealth grow over time. You've got t
 
 ---
 
-*Ready to take control of your finances? Use our [free financial calculators](/calculators) to plan your budget, investments, and path to financial freedom.*`,
+*Ready to take control of your finances? Use our [free financial calculators](/en/calculators) to plan your budget, investments, and path to financial freedom.*`,
       zh: `# 个人理财入门：管理金钱的完整新手指南
 
 掌控财务是你可以做出的最有力的决定之一。本全面指南将教你明智管理金钱和建立安全财务未来所需的一切。
@@ -3093,7 +3093,7 @@ Start small, stay consistent, and watch your wealth grow over time. You've got t
 
 ---
 
-*准备掌控你的财务了吗？使用我们的[免费理财计算器](/calculators)规划你的预算、投资和财务自由之路。*`,
+*准备掌控你的财务了吗？使用我们的[免费理财计算器](/zh/calculators)规划你的预算、投资和财务自由之路。*`,
     },
     author: 'WealthEase Team',
     date: '2025-01-10',
@@ -3912,7 +3912,7 @@ Remember: A budget isn't about being perfect. It's about being intentional with 
 
 ---
 
-*Ready to take control of your finances? Use our [Budget Calculator](/calculators) to create your personalized budget and start your journey to financial freedom.*`,
+*Ready to take control of your finances? Use our [Budget Calculator](/en/calculators/budget) to create your personalized budget and start your journey to financial freedom.*`,
       zh: `# 预算制定完全指南：掌控你的金钱
 
 预算不是限制自己——而是告诉你的钱去哪里，而不是疑惑它去哪了。
@@ -3969,7 +3969,7 @@ Remember: A budget isn't about being perfect. It's about being intentional with 
 
 ---
 
-*准备掌控你的财务了吗？使用我们的[预算计算器](/calculators)创建个性化预算。*`,
+*准备掌控你的财务了吗？使用我们的[预算计算器](/zh/calculators/budget)创建个性化预算。*`,
     },
     author: 'WealthEase Team',
     date: '2025-01-10',
