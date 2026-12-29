@@ -8913,6 +8913,7 @@ If your address document is not in English, ask the provider and its notary part
 | Company name | Not on personal plans; business plans from $14.99/mo | Ask the store | 3 recipient names included (company name OK) |
 | Form 1583 | Online notary $25 (or in-store) | Online notary $25 (or in-store) | Zoom video with its own staff, no notary |
 | Forwarding | Postage + handling, per shipment | Varies by store; sampled $5/bundle + postage | Postage + $2 per shipment |
+| Mail after closure | USPS mail destroyed by default; arrange and prepay remailing before closure | Confirm the local center's written terms before closing | Sign in and request paid forwarding for up to 6 months after closure |
 | Check deposit | $4.95 (up to 5 checks, plus scan/shipping) | Varies by store | $4.95/check + postage |
 
 (December 2026 published prices, cross-checked across two sources each; taxes extra.)
@@ -8932,7 +8933,11 @@ Which state or city? For personal mail, a prestige address is pure vanity — iP
 
 ### 5. Leaving is the trap: know it before you join
 
-**You cannot file a USPS change of address out of a virtual mailbox.** Under DMM 508.1.8.4, when the CMRA relationship ends, neither side files a change-of-address order; instead the CMRA remails your mail for at least 6 months (new postage applies, to the remail address on your Form 1583) — unless you waived remailing in writing, which some providers' terms already include, so read them. After 6 months, mail to the old address is returned.
+**You cannot file a USPS change of address out of a virtual mailbox.** Under [USPS DMM 508.1.8.4](https://pe.usps.com/text/dmm300/508.htm), the CMRA normally must remail your mail for at least 6 months after termination, with new postage, unless you have provided written instructions not to remail. Those instructions may be part of the service agreement. This is not automatic USPS forwarding. After 6 months, only eligible mail classes may be returned to the Post Office; do not rely on continued delivery.
+
+- **iPostal1:** Under its [US terms, Article 32(b)–(c)](https://ipostal1.com/docs/tos/US%20-%20TOS%20-%20Terms%20of%20Service%20-%20Virtual%20Mail%20-%20Customers%20-%20FINAL%20-%2011%2003%202026.pdf#page=25), the default is to accept and destroy USPS mail arriving during the first 6 months after account expiry or closure. To receive it instead, arrange forwarding with your local mail center and prepay the monthly forwarding fee, postage and packing before the account ends. Non-USPS packages have separate rules.
+- **Traveling Mailbox:** Its [closure guide](https://travelingmailbox.com/account-closure-reactivation) says you can sign in and request forwarding of mail on hand or newly received during the 6 months after closure, paying the applicable charges before shipment.
+- **Anytime Mailbox:** Confirm the local mail center's written post-closure terms, charges and deadlines before closing; do not assume either of the other providers' policies applies.
 
 In practice: **before closing, notify every sender** — banks, brokerages, tax authorities, subscriptions — **then close**; download your scans and forward or shred stored paper first. USPS will not forward mail out of a mailbox for you.
 
@@ -8948,7 +8953,7 @@ Two maintenance notes: free physical storage is limited (Traveling Mailbox: 30 d
 
 **Which state should I pick?** For personal mail, the state confers no tax or residency benefit. Choose on price, operator stability, and forwarding convenience — not on a prestige city name worth $10–$30/month extra.
 
-**What happens to my mail if I cancel?** No USPS forwarding. The CMRA remails for at least 6 months at new postage unless you waived it in writing at signup. Notifying every sender before you close is the only reliable method.
+**What happens to my mail if I cancel?** There is no automatic USPS forwarding. iPostal1's US terms default to destroying USPS mail received during the next 6 months unless you arrange and prepay forwarding before closure; Traveling Mailbox allows paid requests during that period. Check Anytime Mailbox's local terms. Update every sender's address, download scans and retrieve important originals before closing.
 
 ---
 
@@ -8997,6 +9002,7 @@ PS Form 1583 是你授权 CMRA 替你收信的 USPS 表格。规则要点（USPS
 | 公司名收信 | 个人版不支持，要公司名版 $14.99/月起 | 逐店确认收件名数量 | 套餐含 3 个收件名（可含公司名） |
 | Form 1583 见证 | 在线公证 $25（或到店见证） | 在线公证 $25（或到店见证） | 与自家员工 Zoom 视频见证，无需公证 |
 | 转寄 | 邮资 + 处理费，逐单计 | 逐店不同，抽查 $5/批 + 邮资 | 邮资 + $2/批（不按件） |
+| 销户后邮件处理 | USPS 邮件默认销毁；关停前约定并预付转寄费用 | 关停前确认当地邮件中心的书面条款 | 关停后 6 个月内仍可登录申请付费转寄 |
 | 支票代存 | $4.95（最多 5 张，另加扫描与寄送） | 逐店不同 | $4.95/张 + 邮资 |
 
 （2026 年 12 月官网口径，双源交叉，明细见文末核实说明；税费另计。）
@@ -9019,7 +9025,11 @@ PS Form 1583 是你授权 CMRA 替你收信的 USPS 表格。规则要点（USPS
 
 ### 5. 退出和搬家的坑：先知道再开通
 
-这是最少被提、代价最高的一条：**虚拟邮箱不能做 USPS change-of-address 转出。** USPS 规则（DMM 508.1.8.4）规定，与 CMRA 关系终止时双方都不向邮局交转址申请；改由 CMRA 在终止后至少 6 个月内把信转寄给你（需新付邮资，转寄地址以 Form 1583 上填的为准）——但你书面指示不转寄的除外，而有些服务商的条款里就含了这条放弃，签约时看清楚。6 个月之后，寄到旧地址的信会被退回。
+这是最少被提、代价最高的一条：**虚拟邮箱不能做 USPS change-of-address 转出。** 按 [USPS DMM 508.1.8.4](https://pe.usps.com/text/dmm300/508.htm)，CMRA 原则上须在服务终止后至少 6 个月内转寄邮件（需新付邮资），但客户书面指示不转寄的除外；这份指示也可能直接写在服务合同里。这不是 USPS 自动转址。6 个月期满后，只有符合规定类别的邮件可以被退回邮局，不要依赖旧地址继续收信。
+
+- **iPostal1：** 按其[美国服务条款第 32(b)–(c) 条](https://ipostal1.com/docs/tos/US%20-%20TOS%20-%20Terms%20of%20Service%20-%20Virtual%20Mail%20-%20Customers%20-%20FINAL%20-%2011%2003%202026.pdf#page=25)，账户到期或销户后 6 个月内收到的 USPS 邮件默认由邮件中心接收并销毁。若要继续转寄，须在账户终止前与当地邮件中心约定，并预付每月转寄费、邮资及包装费。非 USPS 快递包裹另有规则。
+- **Traveling Mailbox：** 按其[销户官方说明](https://travelingmailbox.com/account-closure-reactivation)，销户后 6 个月内仍可登录，申请转寄库存或新收到的邮件，发运前支付相应费用。
+- **Anytime Mailbox：** 关停前向所选当地邮件中心确认销户后的书面处理规则、费用和时限，不要套用另外两家的政策。
 
 实操含义：**换地址前，先逐个通知所有寄信方（银行、券商、税务、订阅）改地址，再关旧邮箱**；关之前把扫描件下载存档、实体信该转寄的转寄、该碎的碎。指望邮局帮你把信从旧邮箱转到新地址，是不存在的服务。
 
@@ -9040,7 +9050,7 @@ A：只能当邮寄地址。居住地址栏必须填真实住址，银行接不�
 A：对个人收信，州本身不带来税务或身份好处。选价格低、运营商稳、转寄方便的地点，别为 prestige 城市名多付 $10–$30/月。
 
 **Q：以后不用了，信怎么办？**
-A：不能靠 USPS 转址。CMRA 终止后至少 6 个月转寄（新付邮资，除非你签约时已书面放弃）。关邮箱前逐个通知寄信方改地址，是唯一可靠的办法。
+A：不能靠 USPS 自动转址。iPostal1 美区默认销毁销户后 6 个月内收到的 USPS 邮件，须在关停前约定并预付转寄费用；Traveling Mailbox 在该期间仍可申请付费转寄；Anytime Mailbox 需查当地邮件中心条款。关停前逐个通知寄信方改地址、下载扫描件、取回重要原件。
 
 ---
 
