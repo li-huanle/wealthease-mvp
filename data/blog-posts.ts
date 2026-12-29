@@ -8531,7 +8531,7 @@ Brokerages are generally friendlier to non-residents (passport + W-8BEN is the s
 
 ### Related reading
 
-The phone piece is expanded in our US phone plan comparison (/en/blog/us-phone-plan-comparison-2026): keep-a-number at ~$30/year, light everyday use at $8/month on yearly billing, unlimited at $25. For the tax ID, see the ITIN application guide (/en/blog/itin-application-guide-2026) and the W-8BEN withholding guide (/en/blog/w8ben-dividend-withholding-guide). On the account side: our broker comparison (/en/compare/broker) and US bank account opening bonuses (/en/blog/us-bank-account-opening-bonuses); for moving money, the cross-border remittance guide (/en/blog/cross-border-remittance-pitfalls).
+The phone piece is expanded in our US phone plan comparison (/en/blog/us-phone-plan-comparison-2026): keep-a-number at ~$30/year, light everyday use at $8/month on yearly billing, unlimited at $25. The address piece is expanded in our US virtual mailbox guide (/en/blog/us-virtual-mailbox-form-1583-guide): Form 1583, three providers from $9.99/month, and why it can never be your residential address. For the tax ID, see the ITIN application guide (/en/blog/itin-application-guide-2026) and the W-8BEN withholding guide (/en/blog/w8ben-dividend-withholding-guide). On the account side: our broker comparison (/en/compare/broker) and US bank account opening bonuses (/en/blog/us-bank-account-opening-bonuses); for moving money, the cross-border remittance guide (/en/blog/cross-border-remittance-pitfalls).
 
 ---
 
@@ -8633,7 +8633,7 @@ A：不用。按需求顺序补：先有能收验证码的号码，再补地址�
 
 ### 相关阅读
 
-手机单项的横评展开在《美国手机卡横评》（/zh/blog/us-phone-plan-comparison-2026）：保号 $30/年、日常 $8/月（年付口径）、无限 $25 三档怎么选。税号看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026），股息预扣看 W-8BEN 填写指南（/zh/blog/w8ben-dividend-withholding-guide）。账户侧：券商对比页（/zh/compare/broker）、《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）；钱怎么进出看《跨境汇款避坑》（/zh/blog/cross-border-remittance-pitfalls）。
+手机单项的横评展开在《美国手机卡横评》（/zh/blog/us-phone-plan-comparison-2026）：保号 $30/年、日常 $8/月（年付口径）、无限 $25 三档怎么选。地址单项的实操展开在《美国虚拟邮箱地址实操》（/zh/blog/us-virtual-mailbox-form-1583-guide）：Form 1583 怎么过、$9.99/月起三家怎么选、为什么不能填居住地址。税号看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026），股息预扣看 W-8BEN 填写指南（/zh/blog/w8ben-dividend-withholding-guide）。账户侧：券商对比页（/zh/compare/broker）、《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）；钱怎么进出看《跨境汇款避坑》（/zh/blog/cross-border-remittance-pitfalls）。
 
 ---
 
@@ -8752,7 +8752,7 @@ A: Check two things: eSIM support (China-model iPhones have none — physical SI
 
 ### Related reading
 
-For the full four-piece setup and the order to build it in, see the cloud-resident digital infrastructure toolkit (/en/blog/us-digital-infrastructure-toolkit): phone → address → tax ID → account. No SSN? See the ITIN application guide (/en/blog/itin-application-guide-2026). On the account side, our broker comparison (/en/compare/broker) and US bank account opening bonuses (/en/blog/us-bank-account-opening-bonuses).
+For the full four-piece setup and the order to build it in, see the cloud-resident digital infrastructure toolkit (/en/blog/us-digital-infrastructure-toolkit): phone → address → tax ID → account. The address piece is expanded in our US virtual mailbox guide (/en/blog/us-virtual-mailbox-form-1583-guide). No SSN? See the ITIN application guide (/en/blog/itin-application-guide-2026). On the account side, our broker comparison (/en/compare/broker) and US bank account opening bonuses (/en/blog/us-bank-account-opening-bonuses).
 
 ---
 
@@ -8856,7 +8856,7 @@ A：先查两件事：手机是否支持 eSIM（国行 iPhone 无 eSIM，只能�
 
 ### 相关阅读
 
-四件套全景与顺序看总纲《云居民数字基建工具箱》（/zh/blog/us-digital-infrastructure-toolkit）：手机 → 地址 → 税号 → 账户。没有 SSN 的看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026）；账户侧看券商对比页（/zh/compare/broker）和《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）。
+四件套全景与顺序看总纲《云居民数字基建工具箱》（/zh/blog/us-digital-infrastructure-toolkit）：手机 → 地址 → 税号 → 账户。地址单项的实操展开在《美国虚拟邮箱地址实操》（/zh/blog/us-virtual-mailbox-form-1583-guide）。没有 SSN 的看《ITIN 税号申请指南（2026 版）》（/zh/blog/itin-application-guide-2026）；账户侧看券商对比页（/zh/compare/broker）和《美国银行开户奖励对比》（/zh/blog/us-bank-account-opening-bonuses）。
 
 ---
 
@@ -8867,6 +8867,194 @@ A：先查两件事：手机是否支持 eSIM（国行 iPhone 无 eSIM，只能�
     readTime: '13 min read',
     category: 'Basics',
     tags: ["US phone plan", "RedPocket", "Ultra Mobile PayGo", "Tello", "US Mobile", "Mint Mobile", "Visible", "Google Voice", "eSIM"],
+  },
+
+  {
+    slug: 'us-virtual-mailbox-form-1583-guide',
+    title: {
+      en: "US Virtual Mailbox Guide: Form 1583, $9.99/Month Plans Compared, and Why It Can't Be Your Residential Address",
+      zh: "美国虚拟邮箱地址实操：Form 1583 怎么过、$9.99/月起三家怎么选、为什么不能填居住地址",
+    },
+    excerpt: {
+      en: "A virtual mailbox buys mail-receiving capability, not residency: it belongs in the mailing-address field only. The real gate is USPS Form 1583 (two IDs plus a witnessed signature). Light use runs $9.99-$15/month; open ten letters a month and Traveling Mailbox's $15 plan with 35 included page scans beats iPostal1's $24.99.",
+      zh: "虚拟邮箱买的是收信能力不是居住身份，只能填 mailing 栏；真正门槛是 Form 1583（两份 ID + 签名见证）。轻量 $9.99-$15/月，差别在拆信计费：每月拆 10 封，Traveling $15 含 35 页扫描，反超 iPostal1 的 $24.99。",
+    },
+    content: {
+      en: `### The short version: three sentences
+
+1. **A virtual mailbox buys mail-receiving capability, not residency.** Under USPS rules it is a CMRA (Commercial Mail Receiving Agency) receiving mail on your behalf: envelope scans, open-and-scan, and forwarding all work, but the address belongs in the mailing-address field only. Entered as a residential address, it is commonly rejected on the spot (Section 4).
+2. **The real gate is USPS Form 1583, not the price.** Two IDs — one photo ID, one proving your real home address — plus a witnessed signature. Without an approved form on file, your mail is returned to the Post Office. It can be done remotely from abroad, but the address document is where most people get stuck (Section 2).
+3. **Light use costs $9.99–$15/month; the difference is how scanning is billed.** Open two or three letters a month and iPostal1 ($9.99/month and up) or Anytime Mailbox (commonly $9.99/month) is cheapest. Open ten, and Traveling Mailbox at $15/month with 35 page scans included wins (Section 3 does the math).
+
+### 1. Four kinds of address — don't mix them up
+
+Your **residential address** is where you actually live; bank applications and identity checks ask for this. Your **mailing address** is where mail should go, and it may differ. A **virtual mailbox** (a CMRA street address plus a private mailbox number, PMB) works as a mailing address and can scan and forward your mail, but it never proves where you live. A **USPS PO Box** receives USPS mail only and fails most banks' address requirements. A **registered agent** — the party that receives legal documents for a company — is a different service entirely.
+
+One rule covers the whole article: **whenever a form asks where you live, answer with where you actually live** (institutions that serve customers abroad accept a foreign address). The mailbox goes only in the "where should we mail this" field.
+
+### 2. Form 1583: clear this before you pay
+
+PS Form 1583 is your written authorization for the CMRA to receive your mail (USPS Domestic Mail Manual 508.1.8, November 2026 edition):
+
+- **One form per recipient** — spouses sharing a box each file their own. Mail for anyone without a form on file is returned to the Post Office as unauthorized.
+- **Two current IDs.** A government photo ID (a foreign passport is on the accepted list) and a document proving the home address you write on the form — a current lease, mortgage or deed of trust, voter or vehicle registration, or a home/vehicle insurance policy. **Utility bills and bank statements are not on the form's list.** Name and address must match the IDs, or the CMRA must refuse the application.
+- **A witnessed signature, two ways:** in front of the CMRA's staff (in person or over live audio-video), or before a notary commissioned in a US state, territory, or DC (also in person or live video). A notary is not a USPS requirement — it's each provider's process choice, and it affects what you pay (Section 3).
+- **Copies of both IDs are uploaded to the USPS CMRA Customer Registration Database**, mandatory since 2023. If that bothers you, decide before signing up — and it's another reason never to use a mailbox registered in someone else's name.
+
+If your address document is not in English, ask the provider and its notary partner whether they accept it or require a translation **before** paying for a year. There is no single published rule.
+
+### 3. Three providers: the monthly fee is the cover charge
+
+| | iPostal1 | Anytime Mailbox | Traveling Mailbox |
+|---|---|---|---|
+| Entry price | Personal $9.99/mo or $99/yr (30 items/mo) | Priced per location; site says cheapest $4.99, average ~$9.99/mo; common Bronze tier $9.99/mo (30 items) | Basic $15/mo or $150/yr (40 envelopes/mo, Sanford, NC) |
+| Open-and-scan | $2.25/letter (up to 10 pages); bundles down to $1.50 | Varies by store; some pages included, overage sampled at $0.50–$1.00/page | 35 pages/mo included; $0.50/page beyond |
+| Locations | Many; Select/Premium/Prestige addresses add $10/$20/$30 per month | Many; each is an independent mail center with its own prices and service | Few; premium addresses sampled at about +$4.95/mo |
+| Company name | Not on personal plans; business plans from $14.99/mo | Ask the store | 3 recipient names included (company name OK) |
+| Form 1583 | Online notary $25 (or in-store) | Online notary $25 (or in-store) | Zoom video with its own staff, no notary |
+| Forwarding | Postage + handling, per shipment | Varies by store; sampled $5/bundle + postage | Postage + $2 per shipment |
+| Check deposit | $4.95 (up to 5 checks, plus scan/shipping) | Varies by store | $4.95/check + postage |
+
+(December 2026 published prices, cross-checked across two sources each; taxes extra.)
+
+**Total-cost math** (our calculation): a light user receiving 10 items and opening 2 letters a month pays iPostal1 $9.99 + 2×$2.25 = **$14.49/month** (about $12.75 on the annual plan), Anytime about $9.99 with scans mostly inside the included pages, Traveling a flat $15. A frequent opener at 10 letters a month pays iPostal1 $9.99 + 10×$1.50 = **$24.99** even with the cheapest scan bundle, while Traveling's $15 and 35 included pages usually still cover it. **The more you open, the better Traveling looks** — it bundles scans by the page while the other two charge per letter or per page.
+
+One structural note on Anytime Mailbox: your real counterparty is the local independent mail center — scan speed, support, and whether the shop stays in business all depend on that operator. A mailbox address accumulates bank, brokerage, and tax mail; moving later is expensive (Section 5), so operator stability belongs in the decision.
+
+Which state or city? For personal mail, a prestige address is pure vanity — iPostal1's top tier adds $30/month for the same mail handling. A mailbox does not make you a resident of that state or change your tax status, so picking an address for its state income tax is meaningless for personal use. What matters: price, operator stability, and forwarding cost/time to where you are (run the provider's shipping calculator for your destination before signing up).
+
+### 4. Where it works, where it doesn't
+
+- **As a mailing address: that's the job.** Statements, tax forms, checks, and notices arrive, get scanned, and you read them online. Whether an issuer will mail a physical card to a CMRA address varies — ask during account opening, not after the card goes missing.
+- **As a residential address for a bank account: no.** The bank customer-identification rule (CIP, 31 CFR 1020.220) requires a real residential or business street address for an individual; a PO Box doesn't satisfy it, and CMRA addresses are flagged in USPS address data, so entering one as your residence is commonly caught and rejected. The honest setup: residential field = where you live (a foreign address if the institution serves customers abroad), mailing field = the mailbox. If an institution doesn't accept non-resident customers at all, don't work around it — pick one that does.
+- **Write the address exactly as given.** USPS requires the box number to be shown as PMB or # (\`10 MAIN ST PMB 234\`); dressing it up as Suite/Apt/Unit is prohibited, and if the building itself has a suite, the format is \`10 MAIN ST STE 11 PMB 234\` — never merge the two numbers. A malformed address can be returned to sender.
+- **Anywhere you must prove where you live** — IDs, registrations, eligibility — a mailbox is not a substitute for actual residence, per each agency's rules.
+
+### 5. Leaving is the trap: know it before you join
+
+**You cannot file a USPS change of address out of a virtual mailbox.** Under DMM 508.1.8.4, when the CMRA relationship ends, neither side files a change-of-address order; instead the CMRA remails your mail for at least 6 months (new postage applies, to the remail address on your Form 1583) — unless you waived remailing in writing, which some providers' terms already include, so read them. After 6 months, mail to the old address is returned.
+
+In practice: **before closing, notify every sender** — banks, brokerages, tax authorities, subscriptions — **then close**; download your scans and forward or shred stored paper first. USPS will not forward mail out of a mailbox for you.
+
+Two maintenance notes: free physical storage is limited (Traveling Mailbox: 30 days, then on-site shredding unless you pay $1/envelope/month to hold; the other two vary by location — check the terms), so handle important mail promptly. And keep auto-renew on: a lapsed mailbox, like a lapsed phone number, means recovering every account tied to it one by one.
+
+### 6. FAQ
+
+**Can I open one from outside the US?** Yes: passport, address document, and a live-video witness (CMRA staff or a US online notary). Traveling Mailbox's video verification explicitly works from abroad; iPostal1 and Anytime Mailbox route you to a $25 online notary. The address document is the usual sticking point — confirm yours is acceptable before paying.
+
+**Is $9.99/month the whole cost?** No. Scanning, forwarding postage, overage items, prestige-address surcharges, and the one-time notary fee sit outside the monthly fee. Light users land around $12.75–$15/month all-in; frequent openers around $15–$25.
+
+**Can I open a bank account with this address?** Only as the mailing address. The residential field must be where you actually live, and whether a bank accepts customers residing abroad varies. Entering a mailbox as your residence risks rejection or, worse, an account closed after opening.
+
+**Which state should I pick?** For personal mail, the state confers no tax or residency benefit. Choose on price, operator stability, and forwarding convenience — not on a prestige city name worth $10–$30/month extra.
+
+**What happens to my mail if I cancel?** No USPS forwarding. The CMRA remails for at least 6 months at new postage unless you waived it in writing at signup. Notifying every sender before you close is the only reliable method.
+
+---
+
+*Related: [US digital infrastructure toolkit](/en/blog/us-digital-infrastructure-toolkit) · [US phone plan comparison](/en/blog/us-phone-plan-comparison-2026) · [ITIN application guide](/en/blog/itin-application-guide-2026) · [US bank account opening bonuses](/en/blog/us-bank-account-opening-bonuses)*
+
+---
+
+*General information only, not tax, legal or investment advice. No affiliate or referral links, no agents recommended. Prices are December 2026 published figures, taxes extra; confirm on each provider's checkout page before ordering. Verified December 29, 2026.*`,
+      zh: `### 先说结论：三句话
+
+1. **虚拟邮箱买的是「收信能力」，不是居住身份。** 它在 USPS 规则里的正式身份是 CMRA（商业邮件接收代理）替你收信：信封扫描、拆信扫描、转寄都能做，但这个地址只能填 mailing address（邮寄地址）栏，填进 residential address（居住地址）栏常被系统直接拒绝，原因在第 4 节。
+2. **开通的真正门槛不是钱，是 USPS Form 1583。** 两份 ID（一份带照片、一份证明你真实住址）+ 签名见证，过不了这张表，信到了也会被退回邮局。人在海外能远程办，但地址证明文件是多数人卡住的一步（第 2 节）。
+3. **轻量使用 $9.99–$15/月够用，差别在拆信怎么收费。** 每月只拆两三封信，iPostal1 个人版 $9.99/月起、Anytime Mailbox 常见档 $9.99/月；每月要拆十封上下，Traveling Mailbox $15/月把 35 页扫描含在套餐里反而便宜（第 3 节有账）。
+
+### 1. 先分清四种地址，别混着填
+
+| 地址类型 | 是什么 | 能干什么 | 不能干什么 |
+|---|---|---|---|
+| Residential address（居住地址） | 你真实住的地方 | 银行开户、身份核验填这一栏 | 不能拿邮箱地址冒充 |
+| Mailing address（邮寄地址） | 你收信的地方，可以和居住地址不同 | 收银行卡、税表、支票、通知信 | 不证明你住在那里 |
+| 虚拟邮箱（CMRA + PMB） | 公司替你收信的街道地址 + 私人邮箱号 | 当 mailing address；扫描/转寄；收包裹（逐店确认） | 当居住地址；证明税务/居住身份 |
+| USPS PO Box | 邮局里的信箱 | 收 USPS 信件 | 多数银行开户不接受；收不了其他快递公司的包裹（部分邮局有 street addressing 服务，逐局确认） |
+
+还有一个常被混为一谈的：**registered agent（注册代理）**是给公司收法律文书的角色，和个人收信的虚拟邮箱是两回事，本篇不展开。
+
+一个贯穿全篇的原则：**凡是表格问「你住在哪里」的场合，答案永远是你真实住的地方**（支持境外客户的机构可以填境外地址）；虚拟邮箱只出现在「信寄到哪里」那一栏。把这两栏分清，后面所有坑都绕得开。
+
+### 2. Form 1583：开通前先把这张表搞定
+
+PS Form 1583 是你授权 CMRA 替你收信的 USPS 表格。规则要点（USPS Domestic Mail Manual 508.1.8，2026 年 11 月版）：
+
+- **每个收信人一份。** 夫妻共用一个邮箱也要各交一份；没有 1583 在档的人，寄给他的信会被 CMRA 退回邮局，标注无授权接收。
+- **两份现行 ID，缺一不可。** 一份政府带照片 ID——外国护照在接受清单内，这是境外读者的标准件；一份证明你在表上所填真实住址的文件，清单内的是当前租约、房贷/信托契据、选民卡、车辆登记、房屋/车辆保险单这一类。**水电账单和银行对账单不在清单内**，别默认能用。姓名和地址必须与 ID 对得上，对不上 CMRA 必须拒绝。
+- **签名要有人见证，两条路任选。** 在 CMRA 员工面前签（现场或实时音视频），或在美国公证人面前签（现场或实时音视频，公证人须是美国各州/领地/DC 委任的）。公证不是 USPS 的强制要求，是各家服务商自己的流程选择——这直接影响你多花多少钱（见下表）。
+- **你的 ID 复印件会被上传 USPS 的 CMRA 客户登记数据库。** 这是 2023 年起的强制要求。介意这一点的人，先想清楚再开通；这也是为什么「找人代开一个邮箱」不可取——登记在别人名下的地址，控制权不在你手里。
+
+境外读者最容易卡在地址证明：手里只有中文租约或保险单的，**付款前先问服务商和公证方是否接受中文文件、要不要英文翻译件**，各家口径不一，本站未查到统一规则。先确认文件能过，再付年费，顺序别反。
+
+### 3. 三家横评：月费只是入场券，拆信费才是总价
+
+| | iPostal1 | Anytime Mailbox | Traveling Mailbox |
+|---|---|---|---|
+| 入门价 | 个人版 $9.99/月或 $99/年（30 件/月） | 按地点定价，官网称最低 $4.99、平均约 $9.99/月；常见 Bronze 档 $9.99/月（30 件/月） | Basic $15/月或 $150/年（40 封/月，Sanford, NC 主址） |
+| 拆信扫描 | $2.25/封（≤10 页），预付包最低 $1.50/封 | 逐店不同：套餐含若干页，超量抽查 $0.50–$1.00/页 | 含 35 页/月，超量 $0.50/页 |
+| 地址选择 | 地点多；Select/Premium/Prestige 地址每月另加 $10/$20/$30 | 地点多；每家店是独立运营商，价格和服务逐店不同 | 地址选择少；premium 地址约另加 $4.95/月（抽查） |
+| 公司名收信 | 个人版不支持，要公司名版 $14.99/月起 | 逐店确认收件名数量 | 套餐含 3 个收件名（可含公司名） |
+| Form 1583 见证 | 在线公证 $25（或到店见证） | 在线公证 $25（或到店见证） | 与自家员工 Zoom 视频见证，无需公证 |
+| 转寄 | 邮资 + 处理费，逐单计 | 逐店不同，抽查 $5/批 + 邮资 | 邮资 + $2/批（不按件） |
+| 支票代存 | $4.95（最多 5 张，另加扫描与寄送） | 逐店不同 | $4.95/张 + 邮资 |
+
+（2026 年 12 月官网口径，双源交叉，明细见文末核实说明；税费另计。）
+
+**按使用量算总账**（本站测算）：
+
+- **轻量型**（每月收 10 件、拆 2 封）：iPostal1 月付 $9.99 + 2×$2.25 = **$14.49/月**，年付摊下来约 $12.75/月；Anytime 典型 Bronze $9.99/月，拆信多半含在套餐页数内；Traveling $15/月全含。这一档 iPostal1 年付和 Anytime 并列最便宜，前提是所选地点就是这个价。
+- **拆信频繁型**（每月拆 10 封）：iPostal1 用 20 次预付包也要 $9.99 + 10×$1.50 = **$24.99/月**；Traveling $15/月、35 页额度通常够用。**拆得越多，Traveling 越划算**，这是三家里计价逻辑最不同的一点：它按页含在套餐里，另外两家按封或按页另收。
+
+怎么选，一句话版：**只收不拆、偶尔拆一封，选 iPostal1 或 Anytime 的低价地点；每月稳定拆多封信，选 Traveling；需要公司名收信，iPostal1 要升到 $14.99 档、Traveling Basic 已含。** 另外注意 Anytime 的运营模式：你实际打交道的是当地那家独立邮件中心，扫描速度、客服、店铺存续都看那家店——选址时把运营商是谁、开了多久也纳入考虑，地址一旦绑上一堆账户，搬家成本很高（第 5 节）。
+
+选哪个州、哪个城市？对个人收信来说，**prestige 地址（曼哈顿之类）纯属为门面付费**，iPostal1 最高档每月多收 $30，收信功能没有任何区别。邮箱地址也不会让你变成该州居民、不会改变税务身份——冲着「无州所得税」去选地址，对个人收信没有意义。真正值得看的只有三件事：价格、运营商稳定性、转寄到你手里的邮资和时效（下单前用服务商的运费计算器按你的目的地核一遍）。
+
+### 4. 能用在哪、不能用在哪
+
+- **当 mailing address 收信：这正是它的用途。** 银行对账单、税表、支票、通知信寄到这里，扫描后你在线看。发卡机构愿不愿意把实体卡寄到 CMRA 地址逐家不同，开户时直接问清楚，别等卡寄丢了才发现。
+- **当 residential address 开户：不行。** 美国银行的客户识别规则（CIP，31 CFR 1020.220）要求个人提供真实的居住或营业街道地址，PO Box 不满足；CMRA 地址在 USPS 地址数据里有专门标记，填进居住栏常被系统识别并拒绝。正确填法：居住栏填真实住址（机构接受境外客户的就填境外地址），邮寄栏填虚拟邮箱。机构根本不接受境外居住者的，就不要绕——换一家接受的。
+- **地址写法别自作聪明。** USPS 规定箱号必须写 PMB 或 #（如 \`10 MAIN ST PMB 234\`），不得改写成 Suite/Apt/Unit 来显得像办公室；街道地址本身带 suite 的，写 \`10 MAIN ST STE 11 PMB 234\`，不能把两个号合并。格式不对，USPS 可以退信。服务商给你的地址长什么样，就原样用在所有表格上。
+- **凡是要求证明你住在哪里的场合**（证件、登记、资格类申请），虚拟邮箱都替代不了真实居住证明，具体以受理机构规则为准。
+
+### 5. 退出和搬家的坑：先知道再开通
+
+这是最少被提、代价最高的一条：**虚拟邮箱不能做 USPS change-of-address 转出。** USPS 规则（DMM 508.1.8.4）规定，与 CMRA 关系终止时双方都不向邮局交转址申请；改由 CMRA 在终止后至少 6 个月内把信转寄给你（需新付邮资，转寄地址以 Form 1583 上填的为准）——但你书面指示不转寄的除外，而有些服务商的条款里就含了这条放弃，签约时看清楚。6 个月之后，寄到旧地址的信会被退回。
+
+实操含义：**换地址前，先逐个通知所有寄信方（银行、券商、税务、订阅）改地址，再关旧邮箱**；关之前把扫描件下载存档、实体信该转寄的转寄、该碎的碎。指望邮局帮你把信从旧邮箱转到新地址，是不存在的服务。
+
+日常维护还有两件小事：实体信的免费存放期有限（Traveling Mailbox 为 30 天，逾期未设 hold 就现场碎掉，hold $1/封/月；其他两家逐店/逐地点看条款），重要信件及时处理；自动续费开好，邮箱断缴和手机号断缴一样，绑在上面的账户全要逐个找回。
+
+### 6. FAQ
+
+**Q：人在中国，能远程开通吗？**
+A：能。护照 + 地址证明文件 + 实时音视频见证（CMRA 员工或美国在线公证）是标准路径，Traveling Mailbox 的视频见证明确支持海外办理，iPostal1/Anytime 走 $25 在线公证。卡点通常在地址证明文件，先确认再付款。
+
+**Q：$9.99/月就是全部成本吗？**
+A：不是。拆信扫描、转寄邮资、超量件数、prestige 地址加价、一次性公证费都在月费之外。按第 3 节的测算，轻量用户实际月支出约 $12.75–$15，拆信频繁的约 $15–$25。
+
+**Q：能用这个地址开银行账户吗？**
+A：只能当邮寄地址。居住地址栏必须填真实住址，银行接不接受境外居住者逐家不同。把邮箱地址填进居住栏，轻则被拒，重则开户后被关户核查。
+
+**Q：选哪个州的地址最划算？**
+A：对个人收信，州本身不带来税务或身份好处。选价格低、运营商稳、转寄方便的地点，别为 prestige 城市名多付 $10–$30/月。
+
+**Q：以后不用了，信怎么办？**
+A：不能靠 USPS 转址。CMRA 终止后至少 6 个月转寄（新付邮资，除非你签约时已书面放弃）。关邮箱前逐个通知寄信方改地址，是唯一可靠的办法。
+
+---
+
+*本站相关：[云居民数字基建工具箱总纲](/zh/blog/us-digital-infrastructure-toolkit) · [美国手机卡横评](/zh/blog/us-phone-plan-comparison-2026) · [ITIN 税号申请指南](/zh/blog/itin-application-guide-2026) · [美国银行开户奖励对比](/zh/blog/us-bank-account-opening-bonuses)*
+
+---
+
+*本文仅为一般信息分享，不构成税务、法律或投资建议；本站不挂 affiliate、不提供推荐链接、不推荐代办。价格为 2026 年 12 月官网口径、税费另加，下单前以各服务商官网结账页为准。数据核实日期：2026 年 12 月 29 日。*`,
+    },
+    author: 'WealthEase Team',
+    date: '2026-12-29',
+    readTime: '11 min read',
+    category: 'Basics',
+    tags: ["virtual mailbox", "CMRA", "Form 1583", "US address", "iPostal1", "Anytime Mailbox", "Traveling Mailbox", "cloud resident"],
   },
 
   ...lifeGuidePosts,
